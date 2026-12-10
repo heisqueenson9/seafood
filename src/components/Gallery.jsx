@@ -222,7 +222,7 @@ const Gallery = () => {
     const activeItem = lightboxIndex !== null ? filteredItems[lightboxIndex] : null;
 
     return (
-        <section className="gallery-section section-padding" style={{ background: 'var(--bg-body)' }}>
+        <section className="gallery-section section-padding" style={{ background: '#faf8f5' }}>
             <div className="container">
                 <div className="section-header-center">
                     <span className="section-eyebrow">Visual Showcase</span>

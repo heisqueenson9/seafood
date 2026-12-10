@@ -5,6 +5,7 @@
 .about-card-layout {
     text-align: left;
     max-width: 1040px;
+    border: 0;
     padding: clamp(1.5rem, 4vw, 3.5rem);
 }
 
@@ -24,7 +25,7 @@
 }
 
 .about-image-frame {
-    border-radius: var(--radius-lg);
+    border-radius: 1.25rem;
     overflow: hidden;
     box-shadow: var(--shadow-md);
     aspect-ratio: 4 / 3;
@@ -76,4 +77,5 @@
 .about-quote-spacing {
     margin-top: 3rem;
     padding: 2.25rem;
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
 }

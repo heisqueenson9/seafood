@@ -107,10 +107,12 @@ const Services = () => {
                                 <div className="menu-product-body">
                                     <div className="menu-product-header">
                                         <h3>{product.name}</h3>
-                                        <span className="menu-product-price">
-                                            GHS {product.price}
-                                            <small>/{product.unit}</small>
-                                        </span>
+                                        {product.unit !== 'kg' && (
+                                            <span className="menu-product-price">
+                                                GHS {product.price}
+                                                <small>/{product.unit}</small>
+                                            </span>
+                                        )}
                                     </div>
                                     <p>{product.description}</p>
                                     <Link

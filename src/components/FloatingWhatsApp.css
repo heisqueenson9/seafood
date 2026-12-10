@@ -23,7 +23,7 @@
     align-items: center;
     justify-content: center;
     box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
-    animation: pulse 2s infinite;
+    animation: pulse 2.4s infinite;
 }
 
 .tooltip {
@@ -56,6 +56,12 @@
 
     100% {
         box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .whatsapp-icon-bg {
+        animation: none;
     }
 }
 

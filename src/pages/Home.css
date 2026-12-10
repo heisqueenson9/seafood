@@ -1,5 +1,20 @@
 .home-features-section {
     background: var(--bg-body);
+    position: relative;
+    overflow: hidden;
+}
+
+.home-features-section::after {
+    content: '';
+    position: absolute;
+    width: 22rem;
+    height: 22rem;
+    border: 1px solid rgba(8, 127, 140, 0.10);
+    border-radius: 50%;
+    right: -12rem;
+    top: -10rem;
+    box-shadow: 0 0 0 3rem rgba(8, 127, 140, 0.025), 0 0 0 6rem rgba(8, 127, 140, 0.018);
+    pointer-events: none;
 }
 
 .feature-card {
@@ -9,7 +24,11 @@
     align-items: center;
     text-align: center;
     position: relative;
-    border-top: 3px solid transparent;
+    border: 0;
+    border-top: 4px solid transparent;
+    min-height: 310px;
+    justify-content: center;
+    box-shadow: 0 18px 50px rgba(8, 47, 58, 0.06);
 }
 
 .feature-card--blue {
@@ -27,7 +46,8 @@
 .feature-icon-wrap {
     width: 68px;
     height: 68px;
-    border-radius: 18px;
+    border-radius: 50%;
+    transform: rotate(-4deg);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -60,7 +80,7 @@
 
 /* Editorial Split Showcase */
 .home-showcase-section {
-    background: var(--bg-surface);
+    background: var(--secondary);
     border-top: 1px solid var(--glass-border);
     border-bottom: 1px solid var(--glass-border);
 }
@@ -124,7 +144,7 @@
 }
 
 .showcase-badge-num {
-    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-family: var(--font-heading);
     font-size: 1.35rem;
     font-weight: 800;
     color: var(--primary-light);
@@ -137,26 +157,28 @@
 }
 
 .showcase-title {
-    font-family: 'Fraunces', 'Plus Jakarta Sans', Georgia, serif;
+    font-family: var(--font-heading);
     font-size: clamp(1.85rem, 3.1vw, 2.45rem);
-    color: var(--secondary);
+    color: #fffdf8;
     margin-bottom: 1rem;
 }
 
 /* Popular Catches Preview */
 .home-popular-section {
     background: var(--bg-surface);
+    position: relative;
     border-top: 1px solid var(--glass-border);
 }
 
 .product-preview-card {
     display: flex;
     flex-direction: column;
+    border-radius: 1.25rem;
 }
 
 .product-preview-img-wrap {
     position: relative;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1 / 0.82;
     overflow: hidden;
     background: #e2e8f0;
 }
@@ -169,7 +191,7 @@
 }
 
 .product-preview-card:hover .product-preview-img-wrap img {
-    transform: scale(1.05);
+    transform: scale(1.08) rotate(0.5deg);
 }
 
 .product-preview-badge {
@@ -235,7 +257,9 @@
 
 /* How It Works */
 .home-steps-section {
-    background: var(--bg-tint);
+    background:
+        linear-gradient(135deg, rgba(98, 214, 202, 0.13), transparent 55%),
+        var(--bg-tint);
 }
 
 .step-card {
@@ -243,10 +267,12 @@
     display: flex;
     flex-direction: column;
     gap: 0.65rem;
+    border-radius: 1.25rem;
+    min-height: 220px;
 }
 
 .step-num {
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: var(--font-heading);
     font-size: 2rem;
     font-weight: 700;
     color: var(--primary);
@@ -348,7 +374,7 @@
 }
 
 .showcase-desc {
-    color: var(--text-body);
+    color: #d3e3df;
     font-size: 1.05rem;
     line-height: 1.75;
     margin-bottom: 1.75rem;
@@ -366,12 +392,12 @@
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    color: var(--text-main);
+    color: #eff8f5;
     font-weight: 500;
 }
 
 .showcase-check {
-    color: var(--primary);
+    color: var(--primary-light);
     flex-shrink: 0;
 }
 
@@ -388,8 +414,10 @@
 }
 
 .home-cta-banner {
-    background: linear-gradient(135deg, #0f172a 0%, #0369a1 100%);
-    border-radius: 1.5rem;
+    background:
+        linear-gradient(120deg, rgba(8, 47, 58, 0.97), rgba(8, 127, 140, 0.88)),
+        url('../Images/photo_11_2026-02-17_15-06-33.jpg') center/cover;
+    border-radius: 2rem;
     padding: 3.5rem;
     display: flex;
     align-items: center;

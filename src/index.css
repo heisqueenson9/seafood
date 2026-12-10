@@ -1,40 +1,24 @@
-/* Google Fonts (Inter) loaded via index.html */
+/* Google Fonts loaded via index.html */
 
 :root {
-  /* Modern Deep Ocean Palette - Solid & Clean */
-  --primary: #0284c7;
-  /* Sky 600 - Vivid Blue */
-  --primary-dark: #0369a1;
-  /* Sky 700 - Deep Blue */
-  --primary-light: #38bdf8;
-  /* Sky 400 - Bright Blue */
+  --font-body: 'DM Sans', sans-serif;
+  --font-heading: 'Manrope', sans-serif;
+  --primary: #087f8c;
+  --primary-dark: #075d66;
+  --primary-light: #62d6ca;
+  --secondary: #082f3a;
+  --accent: #ffb547;
+  --coral: #ef6a4d;
 
-  --secondary: #0b1f3a;
-  /* Deep Maritime Navy */
-  --accent: #d97706;
-  /* Warm Golden Amber */
-  --coral: #d95d39;
-  /* Appetite-triggering Coral */
-
-  --bg-body: #faf8f5;
-  /* Warm Coastal Ivory */
-  --bg-surface: #ffffff;
-  /* Pure White */
-  --bg-tint: #f0f9ff;
-  /* Soft ocean mist tint */
-
-  --text-main: #1e293b;
-  /* Slate 800 - High legibility dark grey */
-  --text-dark: #0f172a;
-  /* Slate 900 - Alias for headings/strong contrast */
-  --text-body: #475569;
-  /* Slate 600 - Body copy */
-  --text-muted: #64748b;
-  /* Slate 500 - Soft grey */
-  --text-light: #94a3b8;
-  /* Slate 400 */
-
-  --glass-border: rgba(15, 23, 42, 0.08);
+  --bg-body: #f4efe5;
+  --bg-surface: #fffdf8;
+  --bg-tint: #e7f2ee;
+  --text-main: #17343a;
+  --text-dark: #082f3a;
+  --text-body: #4f6668;
+  --text-muted: #6d7d7d;
+  --text-light: #9dafaa;
+  --glass-border: rgba(8, 47, 58, 0.10);
   --nav-height: 80px;
   --nav-height-mobile: 72px;
 
@@ -45,9 +29,9 @@
   --shadow-hover: 0 22px 38px -8px rgba(2, 132, 199, 0.16), 0 10px 16px -6px rgba(15, 23, 42, 0.06);
 
   /* Radii - Modern Rounded */
-  --radius-sm: 0.375rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
   --radius-full: 9999px;
 
   /* Transitions */
@@ -61,8 +45,11 @@
 }
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-body);
   background-color: var(--bg-body);
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(255, 181, 71, 0.09), transparent 18rem),
+    radial-gradient(circle at 88% 34%, rgba(98, 214, 202, 0.10), transparent 22rem);
   color: var(--text-main);
   line-height: 1.6;
   min-height: 100vh;
@@ -76,7 +63,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-family: var(--font-heading);
   color: var(--text-dark);
   font-weight: 700;
   line-height: 1.2;
@@ -115,15 +102,13 @@ img {
 /* Layout Utilities */
 .container {
   width: 90%;
-  max-width: 1200px;
-  /* Standard cleaner max-width */
+  max-width: 1240px;
   margin: 0 auto;
   padding: 0 1rem;
 }
 
 .section-padding {
-  padding: 5rem 0;
-  /* consistent robust padding */
+  padding: clamp(4.25rem, 7vw, 7.5rem) 0;
 }
 
 .page-container {
@@ -141,8 +126,7 @@ img {
   align-items: center;
   justify-content: center;
   padding: 0.875rem 2rem;
-  background-color: var(--primary);
-  /* Solid modern blue */
+  background: var(--primary);
   color: white;
   border-radius: var(--radius-full);
   font-weight: 600;
@@ -153,8 +137,8 @@ img {
 }
 
 .btn-primary:hover {
-  background-color: var(--primary-dark);
-  transform: translateY(-2px);
+  background: var(--primary-dark);
+  transform: translateY(-3px);
   box-shadow: var(--shadow-hover);
 }
 
@@ -184,8 +168,8 @@ img {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--primary);
-  background: rgba(2, 132, 199, 0.08);
+  color: var(--primary-dark);
+  background: rgba(98, 214, 202, 0.16);
   padding: 0.35rem 0.9rem;
   border-radius: var(--radius-full);
   margin-bottom: 0.85rem;
@@ -198,12 +182,13 @@ img {
 }
 
 .section-title {
-  font-family: 'Fraunces', 'Plus Jakarta Sans', Georgia, serif;
-  font-size: clamp(1.95rem, 3.4vw, 2.65rem);
+  font-family: var(--font-heading);
+  font-size: clamp(2.25rem, 5vw, 4rem);
   font-weight: 700;
   text-align: center;
   margin-bottom: 0.85rem;
   color: var(--secondary);
+  letter-spacing: -0.035em;
   position: relative;
   display: block;
   width: 100%;
@@ -220,7 +205,7 @@ img {
 
 /* Card Styling - Clean & Modern */
 .glass-card {
-  background: var(--bg-surface);
+  background: rgba(255, 253, 248, 0.92);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
   border: 1px solid rgba(11, 31, 58, 0.07);
@@ -229,7 +214,7 @@ img {
 }
 
 .interactive-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-7px);
   box-shadow: var(--shadow-hover);
   border-color: var(--primary-light);
 }
@@ -326,6 +311,17 @@ img {
 @media (prefers-reduced-motion: no-preference) {
   .scroll-animate {
     animation: fadeUp 0.5s ease-out both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
 

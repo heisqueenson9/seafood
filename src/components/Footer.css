@@ -1,6 +1,8 @@
 /* Modern Footer */
 .site-footer {
-    background: var(--secondary);
+    background:
+        radial-gradient(circle at 85% 20%, rgba(98, 214, 202, 0.10), transparent 18rem),
+        var(--secondary);
     /* Dark Navy */
     color: var(--text-light);
     /* Slate 400 */
@@ -11,7 +13,7 @@
 
 .footer-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
     gap: 3rem;
     margin-bottom: 4rem;
 }

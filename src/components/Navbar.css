@@ -8,16 +8,17 @@
     display: flex;
     align-items: center;
     z-index: 1000;
-    background: var(--secondary);
+    background: rgba(8, 47, 58, 0.96);
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     transition: background-color 0.25s ease, box-shadow 0.25s ease, height 0.25s ease;
 }
 
 .navbar.scrolled {
-    background: rgba(15, 23, 42, 0.94);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    box-shadow: 0 8px 24px -4px rgba(15, 23, 42, 0.35);
+    background: rgba(8, 47, 58, 0.38);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    border-bottom-color: rgba(255, 255, 255, 0.16);
+    box-shadow: 0 8px 24px -4px rgba(5, 28, 35, 0.24);
     height: 72px;
 }
 
@@ -60,6 +61,7 @@
     font-weight: 700;
     letter-spacing: -0.02em;
     color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
 }
 
 /* Navigation Links */
@@ -97,6 +99,16 @@
     padding: 0.6rem 1rem;
     border-radius: var(--radius-sm);
     white-space: nowrap;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.85);
+}
+
+.navbar.scrolled .nav-link:hover,
+.navbar.scrolled .nav-link.active {
+    background: rgba(4, 33, 40, 0.58);
+}
+
+.menu-toggle {
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.85);
 }
 
 .nav-link:hover,

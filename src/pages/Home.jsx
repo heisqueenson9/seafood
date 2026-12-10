@@ -125,16 +125,20 @@ const Home = () => {
                         {features.map((item) => {
                             const Icon = item.icon;
                             return (
-                                <div
+                                <motion.div
                                     key={item.title}
                                     className={`glass-card feature-card feature-card--${item.accent}`}
+                                    initial={{ opacity: 0, y: 24 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true, amount: 0.25 }}
+                                    transition={{ duration: 0.55, delay: 0.08 }}
                                 >
                                     <div className="feature-icon-wrap">
                                         <Icon size={30} strokeWidth={1.75} />
                                     </div>
                                     <h3>{item.title}</h3>
                                     <p>{item.description}</p>
-                                </div>
+                                </motion.div>
                             );
                         })}
                     </div>
@@ -146,15 +150,22 @@ const Home = () => {
                 <div className="container">
                     <div className="section-header-center">
                         <span className="section-eyebrow">Fresh Today</span>
-                        <h2 className="section-title">Popular Catches &amp; Prices</h2>
+                        <h2 className="section-title">Popular Catches</h2>
                         <p className="section-subtitle" style={{ marginBottom: 0 }}>
-                            Transparent pricing for retail &amp; Saturday specials. Wholesale bulk discounts available.
+                            Explore our fresh favorites for retail and wholesale. Message us for current pricing and bulk discounts.
                         </p>
                     </div>
 
                     <div className="grid-3">
                         {popularProducts.map((product) => (
-                            <div key={product.id} className="glass-card interactive-card product-preview-card">
+                            <motion.div
+                                key={product.id}
+                                className="glass-card interactive-card product-preview-card"
+                                initial={{ opacity: 0, y: 28 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true, amount: 0.2 }}
+                                transition={{ duration: 0.5, delay: popularProducts.indexOf(product) * 0.08 }}
+                            >
                                 <div className="product-preview-img-wrap">
                                     <img src={product.image} alt={product.name} loading="lazy" />
                                     <span className="product-preview-badge">{product.badge}</span>
@@ -162,10 +173,6 @@ const Home = () => {
                                 <div className="product-preview-body">
                                     <div className="product-preview-top">
                                         <h3>{product.name}</h3>
-                                        <span className="product-price-tag">
-                                            GHS {product.price}
-                                            <small>/{product.unit}</small>
-                                        </span>
                                     </div>
                                     <p>{product.description}</p>
                                     <Link
@@ -175,7 +182,7 @@ const Home = () => {
                                         Order {product.name} <ArrowRight size={16} style={{ marginLeft: '0.4rem' }} />
                                     </Link>
                                 </div>
-                            </div>
+                            </motion.div>
                         ))}
                     </div>
 
@@ -245,11 +252,18 @@ const Home = () => {
 
                     <div className="grid-3">
                         {steps.map((step) => (
-                            <div key={step.num} className="glass-card step-card">
+                            <motion.div
+                                key={step.num}
+                                className="glass-card step-card"
+                                initial={{ opacity: 0, x: -16 }}
+                                whileInView={{ opacity: 1, x: 0 }}
+                                viewport={{ once: true, amount: 0.3 }}
+                                transition={{ duration: 0.45, delay: steps.indexOf(step) * 0.09 }}
+                            >
                                 <span className="step-num">{step.num}</span>
                                 <h3>{step.title}</h3>
                                 <p>{step.desc}</p>
-                            </div>
+                            </motion.div>
                         ))}
                     </div>
                 </div>
@@ -267,7 +281,14 @@ const Home = () => {
 
                     <div className="grid-3">
                         {reviews.map((review) => (
-                            <div key={review.name} className="glass-card review-card">
+                            <motion.div
+                                key={review.name}
+                                className="glass-card review-card"
+                                initial={{ opacity: 0, y: 20 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true, amount: 0.25 }}
+                                transition={{ duration: 0.5, delay: reviews.indexOf(review) * 0.08 }}
+                            >
                                 <div className="review-stars" aria-label="5 out of 5 stars">
                                     {Array.from({ length: 5 }).map((_, i) => (
                                         <Star key={i} size={16} fill="#d97706" color="#d97706" aria-hidden="true" />
@@ -278,7 +299,7 @@ const Home = () => {
                                     <strong>{review.name}</strong>
                                     <span>{review.location} • {review.item}</span>
                                 </div>
-                            </div>
+                            </motion.div>
                         ))}
                     </div>
                 </div>

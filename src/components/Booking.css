@@ -12,8 +12,8 @@
 }
 
 .booking-card {
-    background-color: #ffffff;
-    border-radius: var(--radius-lg);
+    background: rgba(255, 253, 248, 0.96);
+    border-radius: 1.5rem;
     padding: 2.75rem;
     box-shadow: var(--shadow-lg);
     border: 1px solid var(--glass-border);
@@ -26,7 +26,7 @@
 }
 
 .booking-header h1 {
-    font-family: 'Fraunces', 'Plus Jakarta Sans', Georgia, serif;
+    font-family: var(--font-heading);
     color: var(--secondary);
     font-size: clamp(1.85rem, 3vw, 2.35rem);
     margin-bottom: 0.5rem;
@@ -84,7 +84,7 @@ textarea.form-input {
     font-size: 0.85rem;
     font-weight: 700;
     color: var(--primary);
-    background: rgba(2, 132, 199, 0.1);
+    background: rgba(98, 214, 202, 0.16);
     padding: 0.45rem 0.85rem;
     border-radius: var(--radius-full);
     transition: var(--transition);

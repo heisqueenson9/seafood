@@ -29,7 +29,7 @@
 .contact-icon-badge {
     width: 44px;
     height: 44px;
-    border-radius: 12px;
+    border-radius: 50%;
     background: var(--bg-tint);
     color: var(--primary);
     display: flex;
