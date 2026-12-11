@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { Waves, Truck, ShieldCheck, ArrowRight, Flame } from 'lucide-react';
-import heroPoster from '../Images/image 1.jpg';
+import heroPoster from '../Images/photo_11_2026-02-17_15-06-33.jpg';
 import backgroundVideo from '../Images/background.mp4';
 import videoOne from '../Images/IMG_4152.MP4';
 import videoTwo from '../Images/IMG_4154.MP4';
@@ -55,7 +55,7 @@ const Hero = () => {
                 </div>
                 <div className="container hero-inner">
                     <motion.div className="hero-content" style={{ y: copyY, opacity: copyOpacity }}>
-                        <motion.div
+                        {/* <motion.div
                             initial={{ y: 16, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}
                             transition={{ duration: 0.5 }}
@@ -63,7 +63,7 @@ const Hero = () => {
                         >
                             <Waves size={14} aria-hidden="true" />
                             Deliciously Fresh Seafood • Since 2020
-                        </motion.div>
+                        </motion.div> */}
                         <motion.h1
                             initial={{ y: 20, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}

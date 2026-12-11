@@ -92,6 +92,10 @@
     align-items: center;
 }
 
+.home-showcase-grid > * {
+    min-width: 0;
+}
+
 .showcase-media {
     position: relative;
     padding-bottom: 2.5rem;
@@ -129,38 +133,19 @@
     object-fit: cover;
 }
 
-.showcase-badge {
-    position: absolute;
-    top: 1.25rem;
-    left: 1.25rem;
-    background: rgba(15, 23, 42, 0.88);
-    backdrop-filter: blur(8px);
-    color: #ffffff;
-    padding: 0.75rem 1.15rem;
-    border-radius: var(--radius-md);
-    display: flex;
-    flex-direction: column;
-    box-shadow: var(--shadow-md);
-}
-
-.showcase-badge-num {
-    font-family: var(--font-heading);
-    font-size: 1.35rem;
-    font-weight: 800;
-    color: var(--primary-light);
-    line-height: 1.1;
-}
-
-.showcase-badge-label {
-    font-size: 0.75rem;
-    color: #cbd5e1;
+.home-showcase-section .section-eyebrow {
+    color: #d7fff8;
+    background: rgba(98, 214, 202, 0.2);
+    border: 1px solid rgba(98, 214, 202, 0.42);
 }
 
 .showcase-title {
     font-family: var(--font-heading);
-    font-size: clamp(1.85rem, 3.1vw, 2.45rem);
+    font-size: clamp(1.5rem, 5.5vw, 2.4rem);
+    line-height: 1.18;
     color: #fffdf8;
     margin-bottom: 1rem;
+    overflow-wrap: break-word;
 }
 
 /* Popular Catches Preview */
@@ -414,9 +399,7 @@
 }
 
 .home-cta-banner {
-    background:
-        linear-gradient(120deg, rgba(8, 47, 58, 0.97), rgba(8, 127, 140, 0.88)),
-        url('../Images/photo_11_2026-02-17_15-06-33.jpg') center/cover;
+    background: linear-gradient(120deg, rgba(8, 47, 58, 0.97), rgba(8, 127, 140, 0.88));
     border-radius: 2rem;
     padding: 3.5rem;
     display: flex;

@@ -28,7 +28,7 @@ const Navbar = () => {
     }, []);
 
     const moveMarker = useCallback((element) => {
-        if (!element || !navListRef.current || window.innerWidth <= 820) return;
+        if (!element || !navListRef.current || window.innerWidth <= 880) return;
 
         const parentRect = navListRef.current.getBoundingClientRect();
         const elementRect = element.getBoundingClientRect();
@@ -41,7 +41,7 @@ const Navbar = () => {
     }, []);
 
     const resetMarker = useCallback(() => {
-        if (window.innerWidth <= 820) {
+        if (window.innerWidth <= 880) {
             setMarkerStyle((prev) => ({ ...prev, opacity: 0 }));
             return;
         }

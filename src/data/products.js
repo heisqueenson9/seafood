@@ -1,8 +1,7 @@
 import grouperImg from '../Images/photo_3_2026-02-17_15-06-33.jpg';
-import snapperImg from '../Images/photo_1_2026-02-17_15-06-33.jpg';
-import cassavaImg from '../Images/photo_6_2026-02-17_15-06-33.jpg';
-import prawnsImg from '../Images/photo_10_2026-02-17_15-06-33.jpg';
-import octopusImg from '../Images/photo_11_2026-02-17_15-06-33.jpg';
+import snapperImg from '../Images/photo_17_2026-02-17_15-06-33.jpg';
+import cassavaImg from '../Images/photo_5_2026-02-17_15-06-33.jpg';
+import prawnsImg from '../Images/photo_13_2026-02-17_15-06-33.jpg';
 import friedSquidImg from '../Images/photo_9_2026-02-17_15-06-33.jpg';
 
 export const products = [
@@ -54,7 +53,7 @@ export const products = [
         badge: 'Chef Pick',
         defaultPrep: 'Fresh (Raw)',
         description: 'Tenderized and hygienically packed, ready for grilling or frying.',
-        image: octopusImg,
+        image: null,
     },
     {
         id: 'squid',

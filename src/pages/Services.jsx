@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ImageOff } from 'lucide-react';
 import { products } from '../data/products';
 import '../components/Services.css';
 
@@ -91,9 +91,9 @@ const Services = () => {
                 <div className="menu-highlights-section">
                     <div className="section-header-center">
                         <span className="section-eyebrow">Shoppable Menu</span>
-                        <h2 className="section-title">Menu &amp; Retail Pricing</h2>
+                        <h2 className="section-title">Our Menu</h2>
                         <p className="section-subtitle" style={{ marginBottom: 0 }}>
-                            Select any item to pre-fill your WhatsApp order. Wholesale discounts apply on bulk orders.
+                            Select any item to pre-fill your WhatsApp order. Message us for current pricing and bulk discounts.
                         </p>
                     </div>
 
@@ -101,18 +101,23 @@ const Services = () => {
                         {products.map((product) => (
                             <div key={product.id} className="glass-card interactive-card menu-product-card">
                                 <div className="menu-product-img-wrap">
-                                    <img src={product.image} alt={product.name} loading="lazy" />
+                                    {product.image ? (
+                                        <img src={product.image} alt={product.name} loading="lazy" />
+                                    ) : (
+                                        <div
+                                            className="menu-product-image-placeholder"
+                                            role="img"
+                                            aria-label={`${product.name} photo coming soon`}
+                                        >
+                                            <ImageOff size={28} aria-hidden="true" />
+                                            <span>Photo coming soon</span>
+                                        </div>
+                                    )}
                                     <span className="menu-product-badge">{product.badge}</span>
                                 </div>
                                 <div className="menu-product-body">
                                     <div className="menu-product-header">
                                         <h3>{product.name}</h3>
-                                        {product.unit !== 'kg' && (
-                                            <span className="menu-product-price">
-                                                GHS {product.price}
-                                                <small>/{product.unit}</small>
-                                            </span>
-                                        )}
                                     </div>
                                     <p>{product.description}</p>
                                     <Link

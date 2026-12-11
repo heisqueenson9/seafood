@@ -16,7 +16,7 @@
   --text-main: #17343a;
   --text-dark: #082f3a;
   --text-body: #4f6668;
-  --text-muted: #6d7d7d;
+  --text-muted: #596c6e;
   --text-light: #9dafaa;
   --glass-border: rgba(8, 47, 58, 0.10);
   --nav-height: 80px;
@@ -340,6 +340,12 @@ img {
 
 .skip-link:focus {
   top: 1rem;
+}
+
+body.floating-actions-obscured .music-player,
+body.floating-actions-obscured .floating-whatsapp {
+  visibility: hidden;
+  pointer-events: none;
 }
 
 /* About Page Specific Styles */

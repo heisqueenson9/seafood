@@ -14,8 +14,8 @@ import {
     ChevronDown,
 } from 'lucide-react';
 import { products } from '../data/products';
-import featuredImg from '../Images/about.jpg';
-import friedImg from '../Images/photo_11_2026-02-17_15-06-33.jpg';
+import featuredImg from '../Images/photo_1_2026-02-17_16-39-00.jpg';
+import friedImg from '../Images/photo_10_2026-02-17_15-06-33.jpg';
 import './Home.css';
 
 const features = [
@@ -145,7 +145,7 @@ const Home = () => {
                 </div>
             </section>
 
-            {/* Popular Catch Preview with Prices */}
+            {/* Popular Catch Preview */}
             <section className="section-padding home-popular-section">
                 <div className="container">
                     <div className="section-header-center">
@@ -202,11 +202,7 @@ const Home = () => {
                             <img src={featuredImg} alt="Fresh seafood selection at Queensons Foods" className="showcase-main-img" />
                         </div>
                         <div className="showcase-inset-img-wrap">
-                            <img src={friedImg} alt="Golden fried seafood platter" className="showcase-inset-img" />
-                        </div>
-                        <div className="showcase-badge">
-                            <span className="showcase-badge-num">2020</span>
-                            <span className="showcase-badge-label">Serving Gbawe &amp; Accra</span>
+                            <img src={friedImg} alt="Golden fried fish with lemon" className="showcase-inset-img" />
                         </div>
                     </div>
 

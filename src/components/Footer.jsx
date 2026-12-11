@@ -16,7 +16,7 @@ const Footer = () => {
                     <p className="footer-motto">Deliciously Fresh Seafood.</p>
                     <p className="footer-payment">
                         <Wallet size={15} aria-hidden="true" />
-                        <span>MTN MoMo • Telecel Cash • Cash on Delivery</span>
+                        <span>MTN MoMo • Telecel Cash • AT money</span>
                     </p>
                     <div className="social-links">
                         <a href="https://www.tiktok.com/@queensonsfood" target="_blank" rel="noopener noreferrer" aria-label="Queensons Foods on TikTok"><Video size={20} /></a>

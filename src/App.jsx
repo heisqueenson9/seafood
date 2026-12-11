@@ -1,4 +1,4 @@
-import React, { Suspense, lazy } from 'react';
+import React, { Suspense, lazy, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation, Link } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 
@@ -93,10 +93,72 @@ function AnimatedRoutes() {
     );
 }
 
+function FloatingActionGuard() {
+    useEffect(() => {
+        let frameId = 0;
+        const contentSelector = [
+            'main :is(h1, h2, h3, h4, h5, h6, p, span, li, a, button, label, input, select, textarea)',
+            'footer :is(h1, h2, h3, h4, h5, h6, p, span, li, a, button, label, input, select, textarea)',
+        ].join(', ');
+
+        const updateVisibility = () => {
+            if (frameId) window.cancelAnimationFrame(frameId);
+            frameId = window.requestAnimationFrame(() => {
+                frameId = 0;
+                const floatingActions = document.querySelectorAll('.music-player, .floating-whatsapp');
+                const content = [...document.querySelectorAll(contentSelector)];
+                const isObstructingContent = [...floatingActions].some((action) => {
+                    const actionRect = action.getBoundingClientRect();
+                    if (!actionRect.width || !actionRect.height) return false;
+
+                    return content.some((element) => {
+                        const rect = element.getBoundingClientRect();
+                        const overlaps = (
+                            rect.width > 0 &&
+                            rect.height > 0 &&
+                            rect.right > actionRect.left + 1 &&
+                            rect.left < actionRect.right - 1 &&
+                            rect.bottom > actionRect.top + 1 &&
+                            rect.top < actionRect.bottom - 1
+                        );
+                        if (!overlaps) return false;
+
+                        const style = window.getComputedStyle(element);
+                        return style.display !== 'none' && style.visibility !== 'hidden';
+                    });
+                });
+
+                document.body.classList.toggle('floating-actions-obscured', isObstructingContent);
+            });
+        };
+
+        const contentObserver = new MutationObserver(updateVisibility);
+        const mainContent = document.querySelector('main');
+        if (mainContent) {
+            contentObserver.observe(mainContent, { childList: true, characterData: true, subtree: true });
+        }
+
+        window.addEventListener('scroll', updateVisibility, { passive: true });
+        window.addEventListener('resize', updateVisibility);
+        updateVisibility();
+
+        return () => {
+            if (frameId) window.cancelAnimationFrame(frameId);
+            contentObserver.disconnect();
+            window.removeEventListener('scroll', updateVisibility);
+            window.removeEventListener('resize', updateVisibility);
+            document.body.classList.remove('floating-actions-obscured');
+        };
+    }, []);
+
+    return null;
+}
+
 function App() {
     return (
         <Router>
             <ScrollToTop />
+            <FloatingActionGuard />
             <a href="#main-content" className="skip-link">Skip to main content</a>
             <Navbar />
             <main id="main-content" className="main-content" style={{ minHeight: 'calc(100vh - 300px)' }}>
