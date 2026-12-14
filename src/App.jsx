@@ -1,4 +1,4 @@
-import React, { Suspense, lazy, useEffect } from 'react';
+import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation, Link } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 
@@ -8,12 +8,11 @@ import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
 import ScrollToTop from './components/ScrollToTop';
 
-// Lazy-loaded Pages
-const Home = lazy(() => import('./pages/Home'));
-const About = lazy(() => import('./pages/About'));
-const Services = lazy(() => import('./pages/Services'));
-const Order = lazy(() => import('./pages/Order'));
-const Contact = lazy(() => import('./pages/Contact'));
+import Home from './pages/Home';
+import About from './pages/About';
+import Services from './pages/Services';
+import Order from './pages/Order';
+import Contact from './pages/Contact';
 
 class ErrorBoundary extends React.Component {
     constructor(props) {
@@ -50,14 +49,6 @@ class ErrorBoundary extends React.Component {
     }
 }
 
-function PageLoader() {
-    return (
-        <div className="page-container" style={{ textAlign: 'center', color: 'var(--text-muted)' }}>
-            Loading...
-        </div>
-    );
-}
-
 function NotFound() {
     return (
         <section className="page-container" style={{ textAlign: 'center' }}>
@@ -78,16 +69,14 @@ function AnimatedRoutes() {
 
     return (
         <AnimatePresence mode="wait">
-            <Suspense fallback={<PageLoader />}>
-                <Routes location={location} key={location.pathname}>
-                    <Route path="/" element={<Home />} />
-                    <Route path="/about" element={<About />} />
-                    <Route path="/services" element={<Services />} />
-                    <Route path="/order" element={<Order />} />
-                    <Route path="/contact" element={<Contact />} />
-                    <Route path="*" element={<NotFound />} />
-                </Routes>
-            </Suspense>
+            <Routes location={location} key={location.pathname}>
+                <Route path="/" element={<Home />} />
+                <Route path="/about" element={<About />} />
+                <Route path="/services" element={<Services />} />
+                <Route path="/order" element={<Order />} />
+                <Route path="/contact" element={<Contact />} />
+                <Route path="*" element={<NotFound />} />
+            </Routes>
         </AnimatePresence>
     );
 }
