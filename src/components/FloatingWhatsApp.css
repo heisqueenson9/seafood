@@ -53,4 +53,9 @@
     .tooltip {
         display: none;
     }
+
+    .whatsapp-icon-bg {
+        width: 48px;
+        height: 48px;
+    }
 }

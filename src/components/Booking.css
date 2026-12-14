@@ -13,7 +13,7 @@
 }
 
 .booking-card {
-    background: rgba(255, 253, 248, 0.96);
+    background: var(--bg-card);
     border-radius: 1.5rem;
     padding: 2.75rem;
     box-shadow: var(--shadow-lg);
@@ -27,7 +27,8 @@
 }
 
 .booking-header h1 {
-    font-family: var(--font-heading);
+    font-family: var(--font-display);
+    font-weight: 400;
     color: var(--secondary);
     font-size: clamp(1.85rem, 3vw, 2.35rem);
     margin-bottom: 0.5rem;
@@ -105,7 +106,7 @@ textarea.form-input {
 }
 
 .cart-item-row {
-    background: #ffffff;
+    background: var(--bg-input);
     border: 1px solid var(--glass-border);
     border-radius: var(--radius-md);
     padding: 1rem;
@@ -153,9 +154,9 @@ textarea.form-input {
 .qty-stepper {
     display: inline-flex;
     align-items: center;
-    border: 1px solid #e2e8f0;
+    border: 1px solid var(--border-soft);
     border-radius: var(--radius-md);
-    background: #ffffff;
+    background: var(--bg-input);
     height: 46px;
 }
 
@@ -205,8 +206,8 @@ textarea.form-input {
 .fulfillment-btn {
     padding: 0.75rem 1rem;
     border-radius: var(--radius-md);
-    border: 1px solid #e2e8f0;
-    background: #ffffff;
+    border: 1px solid var(--border-soft);
+    background: var(--bg-input);
     font-weight: 600;
     font-size: 0.95rem;
     color: var(--text-body);
@@ -294,6 +295,18 @@ textarea.form-input {
 
     .cart-item-controls > .form-group:last-child {
         grid-column: 1 / -1;
+    }
+
+    .whatsapp-btn {
+        min-height: 44px;
+        padding: 0.72rem 1rem;
+        font-size: 0.92rem;
+    }
+
+    .fulfillment-btn {
+        min-height: 42px;
+        padding: 0.65rem 0.75rem;
+        font-size: 0.88rem;
     }
 }
 

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { NavLink, Link, useLocation } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu, Moon, Sun, X } from "lucide-react";
 import logo from "../Images/logo.png";
 import "./Navbar.css";
 
@@ -15,6 +15,7 @@ const navLinks = [
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
+    const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || "light");
     const [markerStyle, setMarkerStyle] = useState({ left: 0, width: 0, opacity: 0 });
     const navListRef = useRef(null);
     const location = useLocation();
@@ -83,6 +84,17 @@ const Navbar = () => {
     }, [isOpen]);
 
     const toggleMenu = () => setIsOpen((prev) => !prev);
+    const toggleTheme = () => {
+        const nextTheme = theme === "dark" ? "light" : "dark";
+        document.documentElement.dataset.theme = nextTheme;
+        document.documentElement.style.colorScheme = nextTheme;
+        localStorage.setItem("queensons-theme", nextTheme);
+        document.querySelector('meta[name="theme-color"]')?.setAttribute(
+            "content",
+            nextTheme === "dark" ? "#0d171c" : "#f8efe3"
+        );
+        setTheme(nextTheme);
+    };
 
     return (
         <nav className={`navbar ${scrolled ? "scrolled" : ""}`} aria-label="Primary Navigation">
@@ -139,21 +151,33 @@ const Navbar = () => {
                     </div>
                 </div>
 
-                <div className="desktop-cta">
-                    <Link to="/order" className="btn-primary nav-cta-btn">
-                        Order Now
-                    </Link>
-                </div>
+                <div className="nav-actions">
+                    <button
+                        type="button"
+                        className="theme-toggle"
+                        onClick={toggleTheme}
+                        aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+                        title={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+                    >
+                        {theme === "dark" ? <Sun size={19} /> : <Moon size={19} />}
+                    </button>
 
-                <button
-                    type="button"
-                    className="menu-toggle"
-                    onClick={toggleMenu}
-                    aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
-                    aria-expanded={isOpen}
-                >
-                    <Menu size={26} />
-                </button>
+                    <div className="desktop-cta">
+                        <Link to="/order" className="btn-primary nav-cta-btn">
+                            Order Now
+                        </Link>
+                    </div>
+
+                    <button
+                        type="button"
+                        className="menu-toggle"
+                        onClick={toggleMenu}
+                        aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+                        aria-expanded={isOpen}
+                    >
+                        <Menu size={26} />
+                    </button>
+                </div>
             </div>
 
             <div

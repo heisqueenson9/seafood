@@ -80,7 +80,7 @@
 
 /* Editorial Split Showcase */
 .home-showcase-section {
-    background: var(--secondary);
+    background: var(--dark-surface);
     border-top: 1px solid var(--glass-border);
     border-bottom: 1px solid var(--glass-border);
 }
@@ -140,7 +140,7 @@
 }
 
 .showcase-title {
-    font-family: var(--font-heading);
+    font-family: var(--font-display);
     font-size: clamp(1.5rem, 5.5vw, 2.4rem);
     line-height: 1.18;
     color: #fffdf8;
@@ -171,7 +171,7 @@
     position: relative;
     aspect-ratio: 1 / 0.82;
     overflow: hidden;
-    background: #dbe6e3;
+    background: var(--bg-placeholder);
 }
 
 .product-preview-img-wrap img {
@@ -281,6 +281,11 @@
     .product-preview-body {
         padding: 1.25rem;
     }
+
+    .product-order-btn {
+        width: auto;
+        align-self: flex-start;
+    }
 }
 
 /* How It Works */
@@ -300,7 +305,7 @@
 }
 
 .step-num {
-    font-family: var(--font-heading);
+    font-family: var(--font-display);
     font-size: 2rem;
     font-weight: 700;
     color: var(--primary);
@@ -464,6 +469,8 @@
 }
 
 .home-cta-text h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
     color: #ffffff;
     font-size: clamp(1.5rem, 2.8vw, 2.15rem);
     margin-bottom: 0.65rem;
@@ -531,12 +538,25 @@
     .home-cta-buttons {
         width: 100%;
         flex-direction: column;
-        align-items: stretch;
+        align-items: flex-start;
     }
 
     .showcase-actions a,
     .home-cta-buttons a {
         justify-content: center;
         text-align: center;
+        width: auto;
+        max-width: 100%;
+        padding: 0.7rem 1rem;
+    }
+
+    .home-cta-banner {
+        padding: 2rem 1.25rem;
+        border-radius: 1.25rem;
+    }
+
+    .faq-question {
+        padding: 1rem;
+        font-size: 0.92rem;
     }
 }
