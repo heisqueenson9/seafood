@@ -6,7 +6,6 @@ import { AnimatePresence } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
-import MusicPlayer from './components/MusicPlayer';
 import ScrollToTop from './components/ScrollToTop';
 
 // Lazy-loaded Pages
@@ -166,7 +165,6 @@ function App() {
                     <AnimatedRoutes />
                 </ErrorBoundary>
             </main>
-            <MusicPlayer />
             <FloatingWhatsApp />
             <Footer />
         </Router>
