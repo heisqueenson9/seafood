@@ -110,41 +110,6 @@ const Home = () => {
         >
             <Hero />
 
-            {/* Why Queensons Section */}
-            <section className="section-padding home-features-section">
-                <div className="container">
-                    <div className="section-header-center">
-                        <span className="section-eyebrow">Why Choose Us</span>
-                        <h2 className="section-title">Welcome to Queensons Foods</h2>
-                        <p className="section-subtitle" style={{ marginBottom: 0 }}>
-                            Experience the freshest seafood directly from the ocean to your plate. We specialize in wholesale and retail of premium fish and seafood.
-                        </p>
-                    </div>
-
-                    <div className="grid-3">
-                        {features.map((item) => {
-                            const Icon = item.icon;
-                            return (
-                                <motion.div
-                                    key={item.title}
-                                    className={`glass-card feature-card feature-card--${item.accent}`}
-                                    initial={{ opacity: 0, y: 24 }}
-                                    whileInView={{ opacity: 1, y: 0 }}
-                                    viewport={{ once: true, amount: 0.25 }}
-                                    transition={{ duration: 0.55, delay: 0.08 }}
-                                >
-                                    <div className="feature-icon-wrap">
-                                        <Icon size={30} strokeWidth={1.75} />
-                                    </div>
-                                    <h3>{item.title}</h3>
-                                    <p>{item.description}</p>
-                                </motion.div>
-                            );
-                        })}
-                    </div>
-                </div>
-            </section>
-
             {/* Popular Catch Preview */}
             <section className="section-padding home-popular-section">
                 <div className="container">
@@ -190,6 +155,41 @@ const Home = () => {
                         <Link to="/services" className="btn-secondary">
                             View Full Menu &amp; Pricing
                         </Link>
+                    </div>
+                </div>
+            </section>
+
+            {/* Why Queensons Section */}
+            <section className="section-padding home-features-section">
+                <div className="container">
+                    <div className="section-header-center">
+                        <span className="section-eyebrow">Why Choose Us</span>
+                        <h2 className="section-title">Freshness You Can Trust</h2>
+                        <p className="section-subtitle" style={{ marginBottom: 0 }}>
+                            From trusted fishermen to hygienic preparation, every order is handled with care for homes, restaurants, and events.
+                        </p>
+                    </div>
+
+                    <div className="grid-3">
+                        {features.map((item) => {
+                            const Icon = item.icon;
+                            return (
+                                <motion.div
+                                    key={item.title}
+                                    className={`feature-card feature-card--${item.accent}`}
+                                    initial={{ opacity: 0, y: 18 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: true, amount: 0.25 }}
+                                    transition={{ duration: 0.45, delay: 0.08 }}
+                                >
+                                    <div className="feature-icon-wrap">
+                                        <Icon size={30} strokeWidth={1.75} />
+                                    </div>
+                                    <h3>{item.title}</h3>
+                                    <p>{item.description}</p>
+                                </motion.div>
+                            );
+                        })}
                     </div>
                 </div>
             </section>

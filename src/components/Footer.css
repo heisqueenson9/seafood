@@ -126,7 +126,7 @@
     background: var(--primary);
     border-color: var(--primary);
     transform: translateY(-4px);
-    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.4);
+    box-shadow: 0 4px 12px rgba(8, 127, 140, 0.32);
 }
 
 /* Bottom Bar */

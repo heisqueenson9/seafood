@@ -105,7 +105,7 @@ function FloatingActionGuard() {
             if (frameId) window.cancelAnimationFrame(frameId);
             frameId = window.requestAnimationFrame(() => {
                 frameId = 0;
-                const floatingActions = document.querySelectorAll('.music-player, .floating-whatsapp');
+                const floatingActions = document.querySelectorAll('.floating-whatsapp');
                 const content = [...document.querySelectorAll(contentSelector)];
                 const isObstructingContent = [...floatingActions].some((action) => {
                     const actionRect = action.getBoundingClientRect();

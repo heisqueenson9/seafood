@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react';
-import { Music2 } from 'lucide-react';
+import { Music2, Pause } from 'lucide-react';
 import './MusicPlayer.css';
 
 const musicTracks = Object.entries(
@@ -105,7 +105,8 @@ const MusicPlayer = () => {
                 title={isPlaying ? 'Pause background music' : 'Play shuffled music'}
                 aria-pressed={isPlaying}
             >
-                <Music2 size={22} aria-hidden="true" />
+                {isPlaying ? <Pause size={18} aria-hidden="true" /> : <Music2 size={18} aria-hidden="true" />}
+                <span>{isPlaying ? 'Pause soundtrack' : 'Play site soundtrack'}</span>
             </button>
             {playbackError && <span className="music-player-error" role="status">{playbackError}</span>}
         </div>
