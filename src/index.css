@@ -3,30 +3,30 @@
 :root {
   --font-body: 'Plus Jakarta Sans', sans-serif;
   --font-heading: 'Fraunces', serif;
-  --primary: #d95d48;
-  --primary-dark: #b94635;
-  --primary-light: #f0a06f;
-  --secondary: #15324a;
-  --accent: #2f8f83;
-  --coral: #d95d48;
+  --primary: #147d9a;
+  --primary-dark: #0b5570;
+  --primary-light: #8fd3df;
+  --secondary: #0a3651;
+  --accent: #e78b67;
+  --coral: #d9674f;
 
   --bg-body: #f8efe3;
   --bg-surface: #fffaf3;
   --bg-tint: #e4f0ec;
   --text-main: #334955;
-  --text-dark: #15324a;
+  --text-dark: #0a3651;
   --text-body: #596b72;
   --text-muted: #6c7c80;
   --text-light: #829093;
-  --glass-border: rgba(21, 50, 74, 0.10);
+  --glass-border: rgba(10, 54, 81, 0.10);
   --nav-height: 80px;
   --nav-height-mobile: 72px;
 
   /* Shadows - Soft & Layered */
   --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
-  --shadow-md: 0 6px 18px -8px rgba(21, 50, 74, 0.18);
-  --shadow-lg: 0 18px 36px -18px rgba(21, 50, 74, 0.28);
-  --shadow-hover: 0 20px 34px -18px rgba(217, 93, 72, 0.32);
+  --shadow-md: 0 6px 18px -8px rgba(10, 54, 81, 0.18);
+  --shadow-lg: 0 18px 36px -18px rgba(10, 54, 81, 0.28);
+  --shadow-hover: 0 20px 34px -18px rgba(20, 125, 154, 0.32);
 
   /* Radii - Modern Rounded */
   --radius-sm: 0.5rem;
@@ -48,8 +48,8 @@ body {
   font-family: var(--font-body);
   background-color: var(--bg-body);
   background-image:
-    radial-gradient(circle at 88% 28%, rgba(240, 160, 111, 0.12), transparent 24rem),
-    radial-gradient(circle at 8% 72%, rgba(47, 143, 131, 0.08), transparent 22rem);
+    radial-gradient(circle at 88% 28%, rgba(143, 211, 223, 0.13), transparent 24rem),
+    radial-gradient(circle at 8% 72%, rgba(231, 139, 103, 0.08), transparent 22rem);
   color: var(--text-main);
   line-height: 1.6;
   letter-spacing: -0.01em;
@@ -249,7 +249,7 @@ img {
 .form-input:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(217, 93, 72, 0.14);
+  box-shadow: 0 0 0 3px rgba(20, 125, 154, 0.14);
 }
 
 .form-input::placeholder {
