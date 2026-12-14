@@ -1,37 +1,37 @@
 /* Google Fonts loaded via index.html */
 
 :root {
-  --font-body: 'DM Sans', sans-serif;
-  --font-heading: 'Manrope', sans-serif;
-  --primary: #087f8c;
-  --primary-dark: #075d66;
-  --primary-light: #62d6ca;
-  --secondary: #082f3a;
-  --accent: #ffb547;
-  --coral: #ef6a4d;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-heading: 'Fraunces', serif;
+  --primary: #d95d48;
+  --primary-dark: #b94635;
+  --primary-light: #f0a06f;
+  --secondary: #15324a;
+  --accent: #2f8f83;
+  --coral: #d95d48;
 
-  --bg-body: #f4efe5;
-  --bg-surface: #fffdf8;
-  --bg-tint: #e7f2ee;
-  --text-main: #17343a;
-  --text-dark: #082f3a;
-  --text-body: #4f6668;
-  --text-muted: #596c6e;
-  --text-light: #9dafaa;
-  --glass-border: rgba(8, 47, 58, 0.10);
+  --bg-body: #f8efe3;
+  --bg-surface: #fffaf3;
+  --bg-tint: #e4f0ec;
+  --text-main: #334955;
+  --text-dark: #15324a;
+  --text-body: #596b72;
+  --text-muted: #6c7c80;
+  --text-light: #829093;
+  --glass-border: rgba(21, 50, 74, 0.10);
   --nav-height: 80px;
   --nav-height-mobile: 72px;
 
   /* Shadows - Soft & Layered */
   --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
-  --shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.07), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
-  --shadow-lg: 0 14px 28px -6px rgba(15, 23, 42, 0.1), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
-  --shadow-hover: 0 22px 38px -8px rgba(2, 132, 199, 0.16), 0 10px 16px -6px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 18px -8px rgba(21, 50, 74, 0.18);
+  --shadow-lg: 0 18px 36px -18px rgba(21, 50, 74, 0.28);
+  --shadow-hover: 0 20px 34px -18px rgba(217, 93, 72, 0.32);
 
   /* Radii - Modern Rounded */
   --radius-sm: 0.5rem;
-  --radius-md: 1rem;
-  --radius-lg: 1.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.125rem;
   --radius-full: 9999px;
 
   /* Transitions */
@@ -48,10 +48,11 @@ body {
   font-family: var(--font-body);
   background-color: var(--bg-body);
   background-image:
-    radial-gradient(circle at 12% 8%, rgba(255, 181, 71, 0.09), transparent 18rem),
-    radial-gradient(circle at 88% 34%, rgba(98, 214, 202, 0.10), transparent 22rem);
+    radial-gradient(circle at 88% 28%, rgba(240, 160, 111, 0.12), transparent 24rem),
+    radial-gradient(circle at 8% 72%, rgba(47, 143, 131, 0.08), transparent 22rem);
   color: var(--text-main);
   line-height: 1.6;
+  letter-spacing: -0.01em;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -65,9 +66,9 @@ h5,
 h6 {
   font-family: var(--font-heading);
   color: var(--text-dark);
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.025em;
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
   margin-bottom: 0.75rem;
 }
 
@@ -138,7 +139,7 @@ img {
 
 .btn-primary:hover {
   background: var(--primary-dark);
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   box-shadow: var(--shadow-hover);
 }
 
@@ -165,11 +166,11 @@ img {
 .section-eyebrow {
   display: inline-block;
   font-size: 0.8rem;
-  font-weight: 700;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--primary-dark);
-  background: rgba(98, 214, 202, 0.16);
+  background: rgba(47, 143, 131, 0.12);
   padding: 0.35rem 0.9rem;
   border-radius: var(--radius-full);
   margin-bottom: 0.85rem;
@@ -183,12 +184,12 @@ img {
 
 .section-title {
   font-family: var(--font-heading);
-  font-size: clamp(2.25rem, 5vw, 4rem);
+  font-size: clamp(2.1rem, 4.5vw, 3.4rem);
   font-weight: 700;
   text-align: center;
   margin-bottom: 0.85rem;
   color: var(--secondary);
-  letter-spacing: -0.035em;
+  letter-spacing: -0.045em;
   position: relative;
   display: block;
   width: 100%;
@@ -214,7 +215,7 @@ img {
 }
 
 .interactive-card:hover {
-  transform: translateY(-7px);
+  transform: translateY(-4px);
   box-shadow: var(--shadow-hover);
   border-color: var(--primary-light);
 }
@@ -248,7 +249,7 @@ img {
 .form-input:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.1);
+  box-shadow: 0 0 0 3px rgba(217, 93, 72, 0.14);
 }
 
 .form-input::placeholder {
@@ -342,7 +343,6 @@ img {
   top: 1rem;
 }
 
-body.floating-actions-obscured .music-player,
 body.floating-actions-obscured .floating-whatsapp {
   visibility: hidden;
   pointer-events: none;

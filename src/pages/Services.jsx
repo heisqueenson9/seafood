@@ -1,11 +1,30 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, ImageOff } from 'lucide-react';
+import { ArrowRight, Fish, Flame, ImageOff } from 'lucide-react';
 import { products } from '../data/products';
 import '../components/Services.css';
 
 const Services = () => {
+    const menuGroups = [
+        {
+            id: 'fresh',
+            eyebrow: 'Available Daily',
+            title: 'Fresh Catch',
+            description: 'Whole, cleaned, scaled, or portioned to your preference for home and wholesale orders.',
+            icon: Fish,
+            products: products.filter((product) => product.defaultPrep === 'Fresh (Raw)'),
+        },
+        {
+            id: 'prepared',
+            eyebrow: 'Saturday Kitchen',
+            title: 'Ready to Eat',
+            description: 'Seasoned and fried fresh for pickup, delivery, gatherings, and party platters.',
+            icon: Flame,
+            products: products.filter((product) => product.defaultPrep === 'Fried (Ready to Eat)'),
+        },
+    ];
+
     return (
         <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -97,38 +116,63 @@ const Services = () => {
                         </p>
                     </div>
 
-                    <div className="menu-products-grid">
-                        {products.map((product) => (
-                            <div key={product.id} className="glass-card interactive-card menu-product-card">
-                                <div className="menu-product-img-wrap">
-                                    {product.image ? (
-                                        <img src={product.image} alt={product.name} loading="lazy" />
-                                    ) : (
-                                        <div
-                                            className="menu-product-image-placeholder"
-                                            role="img"
-                                            aria-label={`${product.name} photo coming soon`}
-                                        >
-                                            <ImageOff size={28} aria-hidden="true" />
-                                            <span>Photo coming soon</span>
+                    <div className="menu-groups">
+                        {menuGroups.map((group) => {
+                            const GroupIcon = group.icon;
+                            return (
+                                <section key={group.id} className={`menu-group menu-group--${group.id}`}>
+                                    <div className="menu-group-heading">
+                                        <div className="menu-group-icon" aria-hidden="true">
+                                            <GroupIcon size={23} />
                                         </div>
-                                    )}
-                                    <span className="menu-product-badge">{product.badge}</span>
-                                </div>
-                                <div className="menu-product-body">
-                                    <div className="menu-product-header">
-                                        <h3>{product.name}</h3>
+                                        <div>
+                                            <span>{group.eyebrow}</span>
+                                            <h3>{group.title}</h3>
+                                            <p>{group.description}</p>
+                                        </div>
                                     </div>
-                                    <p>{product.description}</p>
-                                    <Link
-                                        to={`/order?item=${encodeURIComponent(product.name)}&prep=${encodeURIComponent(product.defaultPrep)}`}
-                                        className="btn-primary menu-product-btn"
-                                    >
-                                        Order {product.name} <ArrowRight size={16} style={{ marginLeft: '0.4rem' }} />
-                                    </Link>
-                                </div>
-                            </div>
-                        ))}
+
+                                    <div className="menu-products-grid">
+                                        {group.products.map((product) => (
+                                            <article key={product.id} className="menu-product-card">
+                                                <div className="menu-product-img-wrap">
+                                                    {product.image ? (
+                                                        <img src={product.image} alt={product.name} loading="lazy" />
+                                                    ) : (
+                                                        <div
+                                                            className="menu-product-image-placeholder"
+                                                            role="img"
+                                                            aria-label={`${product.name} photo coming soon`}
+                                                        >
+                                                            <ImageOff size={28} aria-hidden="true" />
+                                                            <span>Photo coming soon</span>
+                                                        </div>
+                                                    )}
+                                                    <span className="menu-product-badge">{product.badge}</span>
+                                                </div>
+                                                <div className="menu-product-body">
+                                                    <div className="menu-product-header">
+                                                        <h4>{product.name}</h4>
+                                                        <span className="menu-product-unit">per {product.unit}</span>
+                                                    </div>
+                                                    <p>{product.description}</p>
+                                                    <div className="menu-product-meta">
+                                                        <span>{product.defaultPrep}</span>
+                                                        <span>Custom preparation available</span>
+                                                    </div>
+                                                    <Link
+                                                        to={`/order?item=${encodeURIComponent(product.name)}&prep=${encodeURIComponent(product.defaultPrep)}`}
+                                                        className="btn-primary menu-product-btn"
+                                                    >
+                                                        Add to order <ArrowRight size={16} aria-hidden="true" />
+                                                    </Link>
+                                                </div>
+                                            </article>
+                                        ))}
+                                    </div>
+                                </section>
+                            );
+                        })}
                     </div>
                 </div>
             </div>

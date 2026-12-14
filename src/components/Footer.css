@@ -1,10 +1,10 @@
 /* Modern Footer */
 .site-footer {
     background:
-        radial-gradient(circle at 85% 20%, rgba(98, 214, 202, 0.10), transparent 18rem),
+        radial-gradient(circle at 85% 20%, rgba(240, 160, 111, 0.12), transparent 18rem),
         var(--secondary);
     /* Dark Navy */
-    color: var(--text-light);
+    color: #c4ced2;
     /* Slate 400 */
     padding: 5rem 0 2rem;
     margin-top: auto;
@@ -126,7 +126,7 @@
     background: var(--primary);
     border-color: var(--primary);
     transform: translateY(-4px);
-    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.4);
+    box-shadow: 0 4px 12px rgba(217, 93, 72, 0.3);
 }
 
 /* Bottom Bar */
@@ -135,7 +135,7 @@
     padding-top: 2rem;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     font-size: 0.875rem;
-    color: var(--text-light);
+    color: #c4ced2;
 }
 
 @media (max-width: 768px) {
