@@ -95,7 +95,7 @@
     justify-content: center;
     gap: 0.5rem;
     color: var(--primary-dark);
-    background: linear-gradient(135deg, var(--bg-tint), #d4e5e1);
+    background: linear-gradient(135deg, var(--bg-tint), #cfe4df);
     font-size: 0.9rem;
     font-weight: 600;
     text-align: center;
