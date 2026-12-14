@@ -3,30 +3,30 @@
 :root {
   --font-body: 'DM Sans', sans-serif;
   --font-heading: 'Manrope', sans-serif;
-  --primary: #007c91;
-  --primary-dark: #005766;
-  --primary-light: #59d6c7;
-  --secondary: #062b3a;
-  --accent: #e7b35a;
-  --coral: #f06a5b;
+  --primary: #1b6b7c;
+  --primary-dark: #124654;
+  --primary-light: #8ac8bd;
+  --secondary: #142b3c;
+  --accent: #d6a85f;
+  --coral: #d96d5b;
 
-  --bg-body: #eef7f6;
-  --bg-surface: #fbfefd;
-  --bg-tint: #ddf2ef;
-  --text-main: #24464d;
-  --text-dark: #062b3a;
-  --text-body: #4c6870;
-  --text-muted: #607a80;
-  --text-light: #71888d;
-  --glass-border: rgba(6, 43, 58, 0.10);
+  --bg-body: #f7f3eb;
+  --bg-surface: #fffdf8;
+  --bg-tint: #e7efed;
+  --text-main: #293f47;
+  --text-dark: #142b3c;
+  --text-body: #52666b;
+  --text-muted: #68797c;
+  --text-light: #7e8e90;
+  --glass-border: rgba(20, 43, 60, 0.10);
   --nav-height: 80px;
   --nav-height-mobile: 72px;
 
   /* Shadows - Soft & Layered */
   --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
-  --shadow-md: 0 6px 18px -8px rgba(6, 43, 58, 0.18);
-  --shadow-lg: 0 18px 36px -18px rgba(6, 43, 58, 0.28);
-  --shadow-hover: 0 20px 34px -18px rgba(0, 124, 145, 0.35);
+  --shadow-md: 0 6px 18px -8px rgba(20, 43, 60, 0.18);
+  --shadow-lg: 0 18px 36px -18px rgba(20, 43, 60, 0.28);
+  --shadow-hover: 0 20px 34px -18px rgba(27, 107, 124, 0.32);
 
   /* Radii - Modern Rounded */
   --radius-sm: 0.5rem;
@@ -48,8 +48,8 @@ body {
   font-family: var(--font-body);
   background-color: var(--bg-body);
   background-image:
-    radial-gradient(circle at 88% 28%, rgba(89, 214, 199, 0.12), transparent 24rem),
-    radial-gradient(circle at 8% 72%, rgba(231, 179, 90, 0.08), transparent 22rem);
+    radial-gradient(circle at 88% 28%, rgba(138, 200, 189, 0.10), transparent 24rem),
+    radial-gradient(circle at 8% 72%, rgba(214, 168, 95, 0.09), transparent 22rem);
   color: var(--text-main);
   line-height: 1.6;
   min-height: 100vh;
@@ -169,7 +169,7 @@ img {
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--primary-dark);
-  background: rgba(89, 214, 199, 0.16);
+  background: rgba(138, 200, 189, 0.18);
   padding: 0.35rem 0.9rem;
   border-radius: var(--radius-full);
   margin-bottom: 0.85rem;
@@ -248,7 +248,7 @@ img {
 .form-input:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(0, 124, 145, 0.14);
+  box-shadow: 0 0 0 3px rgba(27, 107, 124, 0.14);
 }
 
 .form-input::placeholder {

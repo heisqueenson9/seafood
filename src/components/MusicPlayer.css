@@ -28,7 +28,7 @@
 }
 
 .music-player-button:hover {
-    background: rgba(89, 214, 199, 0.16);
+    background: rgba(138, 200, 189, 0.18);
 }
 
 .music-player-button.is-playing {
