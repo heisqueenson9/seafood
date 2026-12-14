@@ -13,18 +13,6 @@ const Hero = () => {
     return (
         <section ref={pinRef} className="hero-pin" aria-label="Queensons Foods introduction">
             <div className="hero">
-                <div className="hero-background" aria-hidden="true">
-                    <video
-                        className="hero-background-video"
-                        src={backgroundVideo}
-                        poster={heroPoster}
-                        autoPlay={!prefersReducedMotion}
-                        loop
-                        muted
-                        playsInline
-                        preload="metadata"
-                    />
-                </div>
                 <div className="container hero-inner">
                     <div className="hero-layout">
                         <motion.div
@@ -48,25 +36,35 @@ const Hero = () => {
                             </div>
                         </motion.div>
 
-                        <motion.aside
-                            className="hero-service-panel"
+                        <motion.div
+                            className="hero-visual"
                             initial={{ x: 24, opacity: 0 }}
                             animate={{ x: 0, opacity: 1 }}
                             transition={{ duration: 0.65, delay: 0.15 }}
-                            aria-label="Seafood preparation options"
                         >
-                            <div className="hero-panel-icon" aria-hidden="true">
-                                <Fish size={24} />
+                            <div className="hero-background" aria-hidden="true">
+                                <video
+                                    className="hero-background-video"
+                                    src={backgroundVideo}
+                                    poster={heroPoster}
+                                    autoPlay={!prefersReducedMotion}
+                                    loop
+                                    muted
+                                    playsInline
+                                    preload="metadata"
+                                />
                             </div>
-                            <span className="hero-panel-label">Prepared your way</span>
-                            <h2>Choose fresh, cleaned, cut, or fried.</h2>
-                            <p>Retail and wholesale quantities are packed cold for pickup or delivery across Accra.</p>
-                            <div className="hero-panel-tags" aria-label="Available services">
-                                <span>Daily fresh catch</span>
-                                <span>Custom cuts</span>
-                                <span>Saturday frying</span>
-                            </div>
-                        </motion.aside>
+                            <aside className="hero-service-panel" aria-label="Seafood preparation options">
+                                <div className="hero-panel-icon" aria-hidden="true">
+                                    <Fish size={21} />
+                                </div>
+                                <div className="hero-panel-copy">
+                                    <span className="hero-panel-label">Prepared your way</span>
+                                    <h2>Fresh, cleaned, cut, or fried.</h2>
+                                    <p>Cold-packed for pickup or delivery across Accra.</p>
+                                </div>
+                            </aside>
+                        </motion.div>
                     </div>
 
                     <motion.div
