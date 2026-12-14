@@ -81,11 +81,11 @@
     border: 1px solid var(--glass-edge);
     border-radius: 1.5rem;
     background:
-        linear-gradient(145deg, rgba(255, 255, 255, 0.58), rgba(255, 250, 243, 0.34)),
+        linear-gradient(145deg, rgba(255, 255, 255, 0.32), rgba(255, 250, 243, 0.12)),
         var(--glass-surface);
     box-shadow: var(--glass-shadow);
-    backdrop-filter: blur(24px) saturate(150%);
-    -webkit-backdrop-filter: blur(24px) saturate(150%);
+    backdrop-filter: blur(30px) saturate(160%);
+    -webkit-backdrop-filter: blur(30px) saturate(160%);
 }
 
 .hero-content::before {
@@ -94,7 +94,7 @@
     pointer-events: none;
     inset: 0 0 auto;
     height: 42%;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.28), transparent);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.16), transparent);
 }
 
 .hero-kicker {
@@ -253,7 +253,7 @@
 .hero-secondary-cta {
     padding: 0.95rem 2.25rem;
     font-size: 1.05rem;
-    background: rgba(255, 255, 255, 0.58);
+    background: rgba(255, 255, 255, 0.28);
     color: var(--primary-dark);
     border: 1px solid var(--primary);
 }

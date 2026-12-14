@@ -20,10 +20,10 @@
   --text-muted: #6c7c80;
   --text-light: #829093;
   --glass-border: rgba(21, 50, 74, 0.10);
-  --glass-surface: rgba(255, 250, 243, 0.62);
-  --glass-surface-strong: rgba(255, 253, 248, 0.78);
-  --glass-edge: rgba(255, 255, 255, 0.72);
-  --glass-shadow: 0 20px 55px -24px rgba(21, 50, 74, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.82);
+  --glass-surface: rgba(255, 250, 243, 0.2);
+  --glass-surface-strong: rgba(255, 253, 248, 0.34);
+  --glass-edge: rgba(255, 255, 255, 0.48);
+  --glass-shadow: 0 20px 55px -24px rgba(21, 50, 74, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.58);
   --nav-height: 80px;
   --nav-height-mobile: 72px;
 
@@ -171,7 +171,7 @@ img {
   align-items: center;
   justify-content: center;
   padding: 0.875rem 2rem;
-  background: rgba(255, 255, 255, 0.58);
+  background: rgba(255, 255, 255, 0.28);
   color: var(--primary);
   border: 2px solid var(--primary);
   border-radius: var(--radius-full);
@@ -233,13 +233,13 @@ img {
 /* Card Styling - Clean & Modern */
 .glass-card {
   background:
-    linear-gradient(145deg, rgba(255, 255, 255, 0.68), rgba(255, 250, 243, 0.48)),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.34), rgba(255, 250, 243, 0.14)),
     var(--glass-surface);
   border-radius: var(--radius-lg);
   box-shadow: var(--glass-shadow);
   border: 1px solid var(--glass-edge);
-  backdrop-filter: blur(22px) saturate(145%);
-  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  backdrop-filter: blur(28px) saturate(155%);
+  -webkit-backdrop-filter: blur(28px) saturate(155%);
   transition: var(--transition);
   overflow: hidden;
 }
@@ -269,7 +269,7 @@ img {
   padding: 0.875rem 1rem;
   border: 1px solid #e2e8f0;
   border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.68);
+  background: rgba(255, 255, 255, 0.46);
   font-family: inherit;
   font-size: 1rem;
   color: var(--text-main);
