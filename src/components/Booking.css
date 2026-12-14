@@ -86,7 +86,7 @@ textarea.form-input {
     font-size: 0.85rem;
     font-weight: 700;
     color: var(--primary);
-    background: rgba(98, 214, 202, 0.16);
+    background: rgba(89, 214, 199, 0.16);
     padding: 0.45rem 0.85rem;
     border-radius: var(--radius-full);
     transition: var(--transition);
