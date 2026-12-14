@@ -1,0 +1,10 @@
+{
+  "description": "No user-facing app functionality is specified; the request describes setting up and verifying an imported project for live and deployment previews.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
