@@ -1,6 +1,6 @@
 /* Modern Booking/Order Section */
 .booking-section {
-    background-color: var(--bg-body);
+    background-color: transparent;
     min-height: 100vh;
 }
 
@@ -13,11 +13,15 @@
 }
 
 .booking-card {
-    background: rgba(255, 253, 248, 0.96);
+    background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.74), rgba(255, 250, 243, 0.56)),
+        var(--glass-surface);
     border-radius: 1.5rem;
     padding: 2.75rem;
-    box-shadow: var(--shadow-lg);
-    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    border: 1px solid var(--glass-edge);
+    backdrop-filter: blur(24px) saturate(145%);
+    -webkit-backdrop-filter: blur(24px) saturate(145%);
     border-top: 4px solid var(--primary);
 }
 
