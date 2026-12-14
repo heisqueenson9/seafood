@@ -1,6 +1,6 @@
 /* Modern Services Section */
 .services-section {
-    background-color: transparent;
+    background-color: var(--bg-body);
     position: relative;
     overflow: hidden;
 }
@@ -13,17 +13,15 @@
 }
 
 .service-card {
-    background: var(--glass-surface-strong);
+    background: #ffffff;
     border-radius: 1.25rem;
     overflow: hidden;
-    box-shadow: var(--glass-shadow);
+    box-shadow: var(--shadow-lg);
     transition: var(--transition);
     position: relative;
     display: flex;
     flex-direction: column;
-    border: 1px solid var(--glass-edge);
-    backdrop-filter: blur(20px) saturate(145%);
-    -webkit-backdrop-filter: blur(20px) saturate(145%);
+    border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 .service-card:hover {
@@ -132,10 +130,8 @@
     overflow: hidden;
     border: 1px solid var(--glass-border);
     border-radius: var(--radius-lg);
-    background: var(--glass-surface-strong);
-    box-shadow: var(--glass-shadow);
-    backdrop-filter: blur(20px) saturate(145%);
-    -webkit-backdrop-filter: blur(20px) saturate(145%);
+    background: var(--bg-surface);
+    box-shadow: var(--shadow-md);
     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 

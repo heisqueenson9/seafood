@@ -1,5 +1,5 @@
 .about-page {
-    background: transparent;
+    background: var(--bg-body);
 }
 
 .about-card-layout {

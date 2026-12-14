@@ -13,7 +13,7 @@
     color: var(--text-main);
     text-align: left;
     overflow: hidden;
-    background: rgba(248, 239, 227, 0.32);
+    background: var(--bg-body);
 }
 
 .hero-background {
@@ -69,32 +69,12 @@
 }
 
 .hero-content {
-    position: relative;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
     gap: 1.25rem;
     max-width: 720px;
-    padding: clamp(1.5rem, 3vw, 2.25rem);
-    overflow: hidden;
-    border: 1px solid var(--glass-edge);
-    border-radius: 1.5rem;
-    background:
-        linear-gradient(145deg, rgba(255, 255, 255, 0.32), rgba(255, 250, 243, 0.12)),
-        var(--glass-surface);
-    box-shadow: var(--glass-shadow);
-    backdrop-filter: blur(30px) saturate(160%);
-    -webkit-backdrop-filter: blur(30px) saturate(160%);
-}
-
-.hero-content::before {
-    content: '';
-    position: absolute;
-    pointer-events: none;
-    inset: 0 0 auto;
-    height: 42%;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.16), transparent);
 }
 
 .hero-kicker {
@@ -135,10 +115,10 @@
     min-height: 0;
     margin: 0;
     overflow: hidden;
-    border: 1px solid var(--glass-edge);
+    border: 1px solid rgba(21, 50, 74, 0.12);
     border-radius: 1.4rem;
     background: var(--secondary);
-    box-shadow: var(--glass-shadow);
+    box-shadow: var(--shadow-lg);
 }
 
 .hero-media-main {
@@ -253,7 +233,7 @@
 .hero-secondary-cta {
     padding: 0.95rem 2.25rem;
     font-size: 1.05rem;
-    background: rgba(255, 255, 255, 0.28);
+    background: var(--bg-surface);
     color: var(--primary-dark);
     border: 1px solid var(--primary);
 }
@@ -281,10 +261,8 @@
     padding: 0.8rem 1.15rem;
     border: 1px solid var(--glass-border);
     border-radius: var(--radius-full);
-    background: var(--glass-surface);
-    box-shadow: var(--glass-shadow);
-    backdrop-filter: blur(16px) saturate(145%);
-    -webkit-backdrop-filter: blur(16px) saturate(145%);
+    background: var(--bg-surface);
+    box-shadow: var(--shadow-sm);
     font-size: 0.875rem;
     font-weight: 500;
     color: var(--text-main);
@@ -387,11 +365,6 @@
 
     .hero-title {
         font-size: clamp(2.5rem, 13vw, 3.4rem);
-    }
-
-    .hero-content {
-        padding: 1.35rem;
-        border-radius: 1.2rem;
     }
 
     .hero-visual {

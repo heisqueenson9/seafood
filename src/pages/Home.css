@@ -1,5 +1,5 @@
 .home-features-section {
-    background: transparent;
+    background: var(--bg-body);
     position: relative;
     overflow: hidden;
 }
@@ -150,7 +150,7 @@
 
 /* Popular Catches Preview */
 .home-popular-section {
-    background: rgba(255, 255, 255, 0.06);
+    background: var(--bg-surface);
     position: relative;
     border-top: 1px solid var(--glass-border);
 }
@@ -291,8 +291,8 @@
 /* How It Works */
 .home-steps-section {
     background:
-        linear-gradient(135deg, rgba(47, 143, 131, 0.14), transparent 55%),
-        rgba(231, 239, 237, 0.46);
+        linear-gradient(135deg, rgba(47, 143, 131, 0.16), transparent 55%),
+        var(--bg-tint);
 }
 
 .step-card {
@@ -324,7 +324,7 @@
 
 /* Customer Reviews */
 .home-reviews-section {
-    background: rgba(255, 255, 255, 0.07);
+    background: var(--bg-surface);
     border-top: 1px solid var(--glass-border);
 }
 
@@ -367,7 +367,7 @@
 
 /* FAQ Accordion */
 .home-faq-section {
-    background: transparent;
+    background: var(--bg-body);
 }
 
 .faq-list {
@@ -443,7 +443,7 @@
 /* Bottom Conversion CTA */
 .home-cta-section {
     padding: 2rem 0 5rem;
-    background: transparent;
+    background: var(--bg-body);
 }
 
 .home-cta-banner {
