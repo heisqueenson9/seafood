@@ -1,9 +1,12 @@
 import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
-import { Fish, Truck, ShieldCheck, ArrowRight, Flame } from 'lucide-react';
-import heroPoster from '../Images/photo_11_2026-02-17_15-06-33.jpg';
-import backgroundVideo from '../Images/background.mp4';
+import { Truck, ShieldCheck, ArrowRight, Flame } from 'lucide-react';
+import prepVideo from '../Images/IMG_4152.MP4';
+import fryVideo from '../Images/IMG_4154.MP4';
+import prepPoster from '../Images/photo_6_2026-02-17_15-06-33.jpg';
+import fryPoster from '../Images/photo_12_2026-02-17_15-06-33.jpg';
+import prawnsImage from '../Images/photo_18_2026-02-17_15-06-33.jpg';
 import './Hero.css';
 
 const Hero = () => {
@@ -42,28 +45,38 @@ const Hero = () => {
                             animate={{ x: 0, opacity: 1 }}
                             transition={{ duration: 0.65, delay: 0.15 }}
                         >
-                            <div className="hero-background" aria-hidden="true">
-                                <video
-                                    className="hero-background-video"
-                                    src={backgroundVideo}
-                                    poster={heroPoster}
-                                    autoPlay={!prefersReducedMotion}
-                                    loop
-                                    muted
-                                    playsInline
-                                    preload="metadata"
-                                />
+                            <div className="hero-media-grid" aria-label="Queensons seafood selection and preparation">
+                                <figure className="hero-media-tile hero-media-main">
+                                    <video
+                                        src={prepVideo}
+                                        poster={prepPoster}
+                                        autoPlay={!prefersReducedMotion}
+                                        loop
+                                        muted
+                                        playsInline
+                                        preload="metadata"
+                                    />
+                                    <figcaption>Prepared fresh to order</figcaption>
+                                </figure>
+
+                                <figure className="hero-media-tile hero-media-photo">
+                                    <img src={prawnsImage} alt="Fresh prawns served with lemon" />
+                                    <figcaption>Coastal favourites</figcaption>
+                                </figure>
+
+                                <figure className="hero-media-tile hero-media-secondary">
+                                    <video
+                                        src={fryVideo}
+                                        poster={fryPoster}
+                                        autoPlay={!prefersReducedMotion}
+                                        loop
+                                        muted
+                                        playsInline
+                                        preload="metadata"
+                                    />
+                                    <figcaption>Cleaned and packed</figcaption>
+                                </figure>
                             </div>
-                            <aside className="hero-service-panel" aria-label="Seafood preparation options">
-                                <div className="hero-panel-icon" aria-hidden="true">
-                                    <Fish size={21} />
-                                </div>
-                                <div className="hero-panel-copy">
-                                    <span className="hero-panel-label">Prepared your way</span>
-                                    <h2>Fresh, cleaned, cut, or fried.</h2>
-                                    <p>Cold-packed for pickup or delivery across Accra.</p>
-                                </div>
-                            </aside>
                         </motion.div>
                     </div>
 
