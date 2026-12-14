@@ -291,7 +291,7 @@ const Home = () => {
                             >
                                 <div className="review-stars" aria-label="5 out of 5 stars">
                                     {Array.from({ length: 5 }).map((_, i) => (
-                                        <Star key={i} size={16} fill="#d97706" color="#d97706" aria-hidden="true" />
+                                        <Star key={i} size={16} fill="#f28c45" color="#f28c45" aria-hidden="true" />
                                     ))}
                                 </div>
                                 <p className="review-text">&ldquo;{review.text}&rdquo;</p>

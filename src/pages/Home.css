@@ -9,11 +9,11 @@
     position: absolute;
     width: 22rem;
     height: 22rem;
-    border: 1px solid rgba(217, 93, 72, 0.12);
+    border: 1px solid rgba(242, 140, 69, 0.12);
     border-radius: 50%;
     right: -12rem;
     top: -10rem;
-    box-shadow: 0 0 0 3rem rgba(217, 93, 72, 0.03), 0 0 0 6rem rgba(217, 93, 72, 0.02);
+    box-shadow: 0 0 0 3rem rgba(242, 140, 69, 0.03), 0 0 0 6rem rgba(242, 140, 69, 0.02);
     pointer-events: none;
 }
 
@@ -36,7 +36,7 @@
 }
 
 .feature-card--teal {
-    border-top-color: #0d9488;
+    border-top-color: #007c83;
 }
 
 .feature-card--amber {
@@ -52,18 +52,18 @@
     align-items: center;
     justify-content: center;
     margin-bottom: 1.5rem;
-    background: rgba(217, 93, 72, 0.1);
+    background: rgba(242, 140, 69, 0.1);
     color: var(--primary);
 }
 
 .feature-card--teal .feature-icon-wrap {
     background: rgba(13, 148, 136, 0.1);
-    color: #0d9488;
+    color: #007c83;
 }
 
 .feature-card--amber .feature-icon-wrap {
     background: rgba(245, 158, 11, 0.12);
-    color: #d97706;
+    color: #c85f25;
 }
 
 .feature-card h3 {
@@ -135,8 +135,8 @@
 
 .home-showcase-section .section-eyebrow {
     color: #d7fff8;
-    background: rgba(240, 160, 111, 0.2);
-    border: 1px solid rgba(240, 160, 111, 0.44);
+    background: rgba(246, 175, 114, 0.2);
+    border: 1px solid rgba(246, 175, 114, 0.44);
 }
 
 .showcase-title {
@@ -291,7 +291,7 @@
 /* How It Works */
 .home-steps-section {
     background:
-        linear-gradient(135deg, rgba(47, 143, 131, 0.16), transparent 55%),
+        linear-gradient(135deg, rgba(0, 124, 131, 0.16), transparent 55%),
         var(--bg-tint);
 }
 
@@ -447,7 +447,7 @@
 }
 
 .home-cta-banner {
-    background: linear-gradient(120deg, rgba(21, 50, 74, 0.98), rgba(217, 93, 72, 0.88));
+    background: linear-gradient(120deg, rgba(21, 59, 68, 0.98), rgba(242, 140, 69, 0.9));
     border-radius: 2rem;
     padding: 3.5rem;
     display: flex;
@@ -464,7 +464,7 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.12em;
-    color: #7dd3fc;
+    color: #8be1df;
     margin-bottom: 0.6rem;
 }
 
