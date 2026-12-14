@@ -137,7 +137,7 @@
 
 .menu-product-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(242, 140, 69, 0.28);
+    border-color: rgba(24, 90, 219, 0.28);
     box-shadow: var(--shadow-hover);
 }
 

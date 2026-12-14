@@ -22,7 +22,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 8px 20px rgba(21, 59, 68, 0.24);
+    box-shadow: 0 8px 20px rgba(10, 36, 99, 0.24);
 }
 
 .tooltip {

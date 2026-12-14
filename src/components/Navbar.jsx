@@ -91,7 +91,7 @@ const Navbar = () => {
         localStorage.setItem("queensons-theme", nextTheme);
         document.querySelector('meta[name="theme-color"]')?.setAttribute(
             "content",
-            nextTheme === "dark" ? "#09191d" : "#fff7e8"
+            nextTheme === "dark" ? "#050d24" : "#ffffff"
         );
         setTheme(nextTheme);
     };
