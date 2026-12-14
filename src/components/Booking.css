@@ -295,6 +295,18 @@ textarea.form-input {
     .cart-item-controls > .form-group:last-child {
         grid-column: 1 / -1;
     }
+
+    .whatsapp-btn {
+        min-height: 44px;
+        padding: 0.72rem 1rem;
+        font-size: 0.92rem;
+    }
+
+    .fulfillment-btn {
+        min-height: 42px;
+        padding: 0.65rem 0.75rem;
+        font-size: 0.88rem;
+    }
 }
 
 @media (max-width: 420px) {

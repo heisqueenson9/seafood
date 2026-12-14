@@ -387,4 +387,10 @@
     .menu-product-header h4 {
         font-size: 1.25rem;
     }
+
+    .menu-product-btn {
+        width: auto;
+        align-self: flex-start;
+        padding: 0.68rem 1rem;
+    }
 }

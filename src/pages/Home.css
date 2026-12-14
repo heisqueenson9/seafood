@@ -281,6 +281,11 @@
     .product-preview-body {
         padding: 1.25rem;
     }
+
+    .product-order-btn {
+        width: auto;
+        align-self: flex-start;
+    }
 }
 
 /* How It Works */
@@ -531,12 +536,25 @@
     .home-cta-buttons {
         width: 100%;
         flex-direction: column;
-        align-items: stretch;
+        align-items: flex-start;
     }
 
     .showcase-actions a,
     .home-cta-buttons a {
         justify-content: center;
         text-align: center;
+        width: auto;
+        max-width: 100%;
+        padding: 0.7rem 1rem;
+    }
+
+    .home-cta-banner {
+        padding: 2rem 1.25rem;
+        border-radius: 1.25rem;
+    }
+
+    .faq-question {
+        padding: 1rem;
+        font-size: 0.92rem;
     }
 }

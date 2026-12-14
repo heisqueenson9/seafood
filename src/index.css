@@ -294,6 +294,13 @@ img {
     padding-top: calc(var(--nav-height-mobile) + 2rem);
     padding-bottom: 3.5rem;
   }
+
+  .btn-primary,
+  .btn-secondary {
+    min-height: 42px;
+    padding: 0.68rem 1.1rem;
+    font-size: 0.9rem;
+  }
 }
 
 /* Scroll Animation Utilities - Cross-browser safe */
