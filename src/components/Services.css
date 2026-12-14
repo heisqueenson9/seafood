@@ -107,7 +107,7 @@
 
 .menu-group-heading h3 {
     font-family: var(--font-display);
-    font-weight: 400;
+    font-weight: 700;
     margin: 0 0 0.45rem;
     color: var(--secondary);
     font-size: clamp(1.8rem, 3vw, 2.6rem);

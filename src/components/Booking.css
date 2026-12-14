@@ -28,7 +28,7 @@
 
 .booking-header h1 {
     font-family: var(--font-display);
-    font-weight: 400;
+    font-weight: 700;
     color: var(--secondary);
     font-size: clamp(1.85rem, 3vw, 2.35rem);
     margin-bottom: 0.5rem;

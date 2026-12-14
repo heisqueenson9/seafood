@@ -141,6 +141,7 @@
 
 .showcase-title {
     font-family: var(--font-display);
+    font-weight: 700;
     font-size: clamp(1.5rem, 5.5vw, 2.4rem);
     line-height: 1.18;
     color: #fffdf8;
@@ -470,7 +471,7 @@
 
 .home-cta-text h2 {
     font-family: var(--font-display);
-    font-weight: 400;
+    font-weight: 700;
     color: #ffffff;
     font-size: clamp(1.5rem, 2.8vw, 2.15rem);
     margin-bottom: 0.65rem;
