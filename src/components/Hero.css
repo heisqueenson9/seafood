@@ -117,7 +117,7 @@
     overflow: hidden;
     border: 1px solid rgba(21, 50, 74, 0.12);
     border-radius: 1.4rem;
-    background: var(--secondary);
+    background: var(--dark-surface);
     box-shadow: var(--shadow-lg);
 }
 

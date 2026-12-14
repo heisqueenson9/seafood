@@ -8,18 +8,23 @@
   --primary-dark: #b94635;
   --primary-light: #f0a06f;
   --secondary: #15324a;
+  --dark-surface: #15324a;
   --accent: #2f8f83;
   --coral: #d95d48;
 
   --bg-body: #f8efe3;
   --bg-surface: #fffaf3;
   --bg-tint: #e4f0ec;
+  --bg-card: #fffdf8;
+  --bg-input: #ffffff;
+  --bg-placeholder: #dbe6e3;
   --text-main: #334955;
   --text-dark: #15324a;
   --text-body: #596b72;
   --text-muted: #6c7c80;
   --text-light: #829093;
   --glass-border: rgba(21, 50, 74, 0.10);
+  --border-soft: #e2e8f0;
   --nav-height: 80px;
   --nav-height-mobile: 72px;
 
@@ -37,6 +42,33 @@
 
   /* Transitions */
   --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+:root[data-theme='dark'] {
+  --primary: #f07a64;
+  --primary-dark: #ff9a85;
+  --primary-light: #f4ad83;
+  --secondary: #e8f1f3;
+  --dark-surface: #10252d;
+  --accent: #58b8aa;
+  --coral: #ff8a74;
+  --bg-body: #0d171c;
+  --bg-surface: #132229;
+  --bg-tint: #1a3335;
+  --bg-card: #17272e;
+  --bg-input: #101d23;
+  --bg-placeholder: #20343a;
+  --text-main: #d6e1e3;
+  --text-dark: #f2f7f7;
+  --text-body: #bac9cc;
+  --text-muted: #9eb1b5;
+  --text-light: #81969b;
+  --glass-border: rgba(226, 239, 239, 0.12);
+  --border-soft: #30444b;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 8px 22px -10px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 22px 42px -18px rgba(0, 0, 0, 0.68);
+  --shadow-hover: 0 20px 34px -18px rgba(240, 122, 100, 0.42);
 }
 
 * {
@@ -57,6 +89,13 @@ body {
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+:root[data-theme='dark'] body {
+  background-image:
+    radial-gradient(circle at 88% 28%, rgba(240, 122, 100, 0.08), transparent 24rem),
+    radial-gradient(circle at 8% 72%, rgba(88, 184, 170, 0.07), transparent 22rem);
 }
 
 h1,
@@ -149,7 +188,7 @@ img {
   align-items: center;
   justify-content: center;
   padding: 0.875rem 2rem;
-  background-color: white;
+  background-color: var(--bg-input);
   color: var(--primary);
   border: 2px solid var(--primary);
   border-radius: var(--radius-full);
@@ -207,10 +246,10 @@ img {
 
 /* Card Styling - Clean & Modern */
 .glass-card {
-  background: rgba(255, 253, 248, 0.92);
+  background: var(--bg-card);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
-  border: 1px solid rgba(11, 31, 58, 0.07);
+  border: 1px solid var(--glass-border);
   transition: var(--transition);
   overflow: hidden;
 }
@@ -238,9 +277,9 @@ img {
   display: block;
   width: 100%;
   padding: 0.875rem 1rem;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--border-soft);
   border-radius: var(--radius-md);
-  background: #fff;
+  background: var(--bg-input);
   font-family: inherit;
   font-size: 1rem;
   color: var(--text-main);
@@ -339,7 +378,7 @@ img {
   top: -100px;
   left: 1rem;
   z-index: 2000;
-  background: var(--secondary);
+  background: var(--dark-surface);
   color: #ffffff;
   padding: 0.75rem 1.25rem;
   border-radius: var(--radius-md);

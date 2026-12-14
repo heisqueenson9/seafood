@@ -13,7 +13,7 @@
 }
 
 .service-card {
-    background: #ffffff;
+    background: var(--bg-card);
     border-radius: 1.25rem;
     overflow: hidden;
     box-shadow: var(--shadow-lg);
@@ -21,7 +21,7 @@
     position: relative;
     display: flex;
     flex-direction: column;
-    border: 1px solid rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--glass-border);
 }
 
 .service-card:hover {
@@ -91,7 +91,7 @@
     display: grid;
     place-items: center;
     border-radius: 50%;
-    background: var(--secondary);
+    background: var(--dark-surface);
     color: var(--primary-light);
 }
 
@@ -145,7 +145,7 @@
     position: relative;
     aspect-ratio: 4 / 3;
     overflow: hidden;
-    background: #e2e8f0;
+    background: var(--bg-placeholder);
 }
 
 .menu-product-image-placeholder {
@@ -157,7 +157,7 @@
     justify-content: center;
     gap: 0.5rem;
     color: var(--primary-dark);
-    background: linear-gradient(135deg, var(--bg-tint), #cfe4df);
+    background: linear-gradient(135deg, var(--bg-tint), var(--bg-placeholder));
     font-size: 0.9rem;
     font-weight: 600;
     text-align: center;
@@ -321,7 +321,7 @@
 
 .service-note {
     margin-top: auto;
-    background: #f8fafc;
+    background: var(--bg-tint);
     /* Very light slate background */
     padding: 1rem;
     border-radius: var(--radius-md);

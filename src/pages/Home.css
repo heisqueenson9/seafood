@@ -80,7 +80,7 @@
 
 /* Editorial Split Showcase */
 .home-showcase-section {
-    background: var(--secondary);
+    background: var(--dark-surface);
     border-top: 1px solid var(--glass-border);
     border-bottom: 1px solid var(--glass-border);
 }
@@ -171,7 +171,7 @@
     position: relative;
     aspect-ratio: 1 / 0.82;
     overflow: hidden;
-    background: #dbe6e3;
+    background: var(--bg-placeholder);
 }
 
 .product-preview-img-wrap img {

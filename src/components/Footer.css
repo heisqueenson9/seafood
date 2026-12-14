@@ -2,7 +2,7 @@
 .site-footer {
     background:
         radial-gradient(circle at 85% 20%, rgba(240, 160, 111, 0.12), transparent 18rem),
-        var(--secondary);
+        var(--dark-surface);
     /* Dark Navy */
     color: #c4ced2;
     /* Slate 400 */
