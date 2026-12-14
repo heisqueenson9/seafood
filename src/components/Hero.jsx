@@ -1,104 +1,78 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
-import { Waves, Truck, ShieldCheck, ArrowRight, Flame } from 'lucide-react';
+import { motion, useReducedMotion } from 'framer-motion';
+import { Fish, Truck, ShieldCheck, ArrowRight, Flame } from 'lucide-react';
 import heroPoster from '../Images/photo_11_2026-02-17_15-06-33.jpg';
 import backgroundVideo from '../Images/background.mp4';
-import videoOne from '../Images/IMG_4152.MP4';
-import videoTwo from '../Images/IMG_4154.MP4';
 import './Hero.css';
-
-const heroVideos = [backgroundVideo, videoOne, videoTwo];
 
 const Hero = () => {
     const pinRef = useRef(null);
-    const [activeVideoIndex, setActiveVideoIndex] = useState(0);
     const prefersReducedMotion = useReducedMotion();
-    const { scrollYProgress } = useScroll({
-        target: pinRef,
-        offset: ['start start', 'end end'],
-    });
-    const copyY = useTransform(scrollYProgress, [0, 0.45, 1], ['10%', '0%', '-4%']);
-    const copyOpacity = useTransform(scrollYProgress, [0, 0.12, 0.9, 1], [0.65, 1, 1, 0.85]);
-
-    useEffect(() => {
-        if (prefersReducedMotion) return undefined;
-
-        const rotationTimer = window.setInterval(() => {
-            setActiveVideoIndex((index) => (index + 1) % heroVideos.length);
-        }, 9000);
-
-        return () => window.clearInterval(rotationTimer);
-    }, [prefersReducedMotion]);
 
     return (
         <section ref={pinRef} className="hero-pin" aria-label="Queensons Foods introduction">
             <div className="hero">
                 <div className="hero-background" aria-hidden="true">
-                    <AnimatePresence initial={false} mode="sync">
-                        <motion.video
-                            key={heroVideos[activeVideoIndex]}
-                            className="hero-background-video"
-                            src={heroVideos[activeVideoIndex]}
-                            poster={heroPoster}
-                            autoPlay={!prefersReducedMotion}
-                            loop
-                            muted
-                            playsInline
-                            preload="metadata"
-                            initial={{ opacity: 0 }}
-                            animate={{ opacity: 1 }}
-                            exit={{ opacity: 0 }}
-                            transition={{ duration: prefersReducedMotion ? 0 : 1.2, ease: 'easeInOut' }}
-                        />
-                    </AnimatePresence>
+                    <video
+                        className="hero-background-video"
+                        src={backgroundVideo}
+                        poster={heroPoster}
+                        autoPlay={!prefersReducedMotion}
+                        loop
+                        muted
+                        playsInline
+                        preload="metadata"
+                    />
                 </div>
                 <div className="container hero-inner">
-                    <motion.div className="hero-content" style={{ y: copyY, opacity: copyOpacity }}>
-                        {/* <motion.div
-                            initial={{ y: 16, opacity: 0 }}
-                            animate={{ y: 0, opacity: 1 }}
-                            transition={{ duration: 0.5 }}
-                            className="hero-subtitle"
-                        >
-                            <Waves size={14} aria-hidden="true" />
-                            Deliciously Fresh Seafood • Since 2020
-                        </motion.div> */}
-                        <motion.h1
-                            initial={{ y: 20, opacity: 0 }}
-                            animate={{ y: 0, opacity: 1 }}
-                            transition={{ duration: 0.6, delay: 0.08 }}
-                            className="hero-title"
-                        >
-                            Queensons Foods
-                        </motion.h1>
-                        <motion.p
-                            initial={{ y: 20, opacity: 0 }}
-                            animate={{ y: 0, opacity: 1 }}
-                            transition={{ duration: 0.6, delay: 0.16 }}
-                            className="hero-description"
-                        >
-                            Ocean-fresh Grouper, Red Snapper, Prawns, and Saturday fried seafood — hygienically preserved and delivered from the sea to your table.
-                        </motion.p>
+                    <div className="hero-layout">
                         <motion.div
-                            initial={{ y: 20, opacity: 0 }}
+                            className="hero-content"
+                            initial={{ y: 22, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}
-                            transition={{ duration: 0.6, delay: 0.24 }}
-                            className="hero-actions"
+                            transition={{ duration: 0.65 }}
                         >
-                            <Link to="/order" className="btn-primary hero-cta">
-                                Order Yours Now <ArrowRight size={18} style={{ marginLeft: '0.5rem' }} />
-                            </Link>
-                            <Link to="/services" className="btn-secondary hero-secondary-cta">
-                                Explore Services
-                            </Link>
+                            <span className="hero-kicker">Fresh seafood in Accra</span>
+                            <h1 className="hero-title">Fresh from the coast. Ready for your table.</h1>
+                            <p className="hero-description">
+                                Grouper, Red Snapper, Prawns, and Saturday fried seafood—cleaned, preserved, and prepared around your order.
+                            </p>
+                            <div className="hero-actions">
+                                <Link to="/order" className="btn-primary hero-cta">
+                                    Start an order <ArrowRight size={18} aria-hidden="true" />
+                                </Link>
+                                <Link to="/services" className="btn-secondary hero-secondary-cta">
+                                    Browse the catch
+                                </Link>
+                            </div>
                         </motion.div>
-                    </motion.div>
+
+                        <motion.aside
+                            className="hero-service-panel"
+                            initial={{ x: 24, opacity: 0 }}
+                            animate={{ x: 0, opacity: 1 }}
+                            transition={{ duration: 0.65, delay: 0.15 }}
+                            aria-label="Seafood preparation options"
+                        >
+                            <div className="hero-panel-icon" aria-hidden="true">
+                                <Fish size={24} />
+                            </div>
+                            <span className="hero-panel-label">Prepared your way</span>
+                            <h2>Choose fresh, cleaned, cut, or fried.</h2>
+                            <p>Retail and wholesale quantities are packed cold for pickup or delivery across Accra.</p>
+                            <div className="hero-panel-tags" aria-label="Available services">
+                                <span>Daily fresh catch</span>
+                                <span>Custom cuts</span>
+                                <span>Saturday frying</span>
+                            </div>
+                        </motion.aside>
+                    </div>
 
                     <motion.div
                         initial={{ y: 24, opacity: 0 }}
                         animate={{ y: 0, opacity: 1 }}
-                        transition={{ duration: 0.6, delay: 0.35 }}
+                        transition={{ duration: 0.6, delay: 0.3 }}
                         className="hero-trust-bar"
                     >
                         <div className="trust-item">
