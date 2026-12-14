@@ -6,7 +6,13 @@ import { products } from '../data/products';
 import '../components/Booking.css';
 
 const validPreps = ['Fresh (Raw)', 'Fried (Ready to Eat)'];
-const productNames = [...products.map((p) => p.name), 'Other'];
+const productNames = [
+    ...products.map((p) => p.name),
+    'Fish Fillets',
+    'Kingklip',
+    'Tuna Chunks',
+    'Other',
+];
 const priceMap = Object.fromEntries(products.map((p) => [p.name, { price: p.price, unit: p.unit }]));
 
 const Order = () => {
@@ -84,11 +90,6 @@ const Order = () => {
         setCartItems((prev) => prev.filter((_, i) => i !== index));
     };
 
-    const estimatedTotal = cartItems.reduce((sum, item) => {
-        const info = priceMap[item.seafood];
-        return info ? sum + info.price * item.quantity : sum;
-    }, 0);
-
     const handleSubmit = (e) => {
         e.preventDefault();
 
@@ -112,7 +113,6 @@ const Order = () => {
             '---------------------',
             '*Items:*',
             itemsLines,
-            estimatedTotal > 0 ? `*Estimated Total:* GHS ${estimatedTotal}` : '',
             '---------------------',
             `*Notes:* ${formData.notes || 'None'}`,
         ]
@@ -231,7 +231,6 @@ const Order = () => {
                                                             {productNames.map((name) => (
                                                                 <option key={name} value={name}>
                                                                     {name}
-                                                                    {priceMap[name] ? ` (GHS ${priceMap[name].price}/${priceMap[name].unit})` : ''}
                                                                 </option>
                                                             ))}
                                                         </select>
@@ -303,12 +302,6 @@ const Order = () => {
                                         ))}
                                     </div>
 
-                                    {estimatedTotal > 0 && (
-                                        <div className="cart-total-bar">
-                                            <span>Estimated Subtotal</span>
-                                            <strong>GHS {estimatedTotal}</strong>
-                                        </div>
-                                    )}
                                 </div>
 
                                 {/* Fulfillment Toggle */}

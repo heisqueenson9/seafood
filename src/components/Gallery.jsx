@@ -3,56 +3,28 @@ import './Gallery.css';
 import { ZoomIn, X, ChevronLeft, ChevronRight, Play, Pause, Maximize2, ImageOff } from 'lucide-react';
 import video1 from '../Images/IMG_4152.MP4';
 import video2 from '../Images/IMG_4154.MP4';
-import img10 from '../Images/photo_10_2026-02-17_15-06-33.jpg';
-import img11 from '../Images/photo_11_2026-02-17_15-06-33.jpg';
-import img12 from '../Images/photo_12_2026-02-17_15-06-33.jpg';
-import img13 from '../Images/photo_13_2026-02-17_15-06-33.jpg';
-import img14 from '../Images/photo_14_2026-02-17_15-06-33.jpg';
-import img15 from '../Images/photo_15_2026-02-17_15-06-33.jpg';
-import img16 from '../Images/photo_16_2026-02-17_15-06-33.jpg';
-import img17 from '../Images/photo_17_2026-02-17_15-06-33.jpg';
-import img18 from '../Images/photo_18_2026-02-17_15-06-33.jpg';
-import img19 from '../Images/photo_19_2026-02-17_15-06-33.jpg';
-import img20 from '../Images/photo_20_2026-02-17_15-06-33.jpg';
-import img21 from '../Images/photo_21_2026-02-17_15-06-33.jpg';
-
 import img1 from '../Images/photo_1_2026-02-17_15-06-33.jpg';
 import img2 from '../Images/photo_2_2026-02-17_15-06-33.jpg';
-import img3 from '../Images/photo_3_2026-02-17_15-06-33.jpg';
 import img4 from '../Images/photo_4_2026-02-17_15-06-33.jpg';
-import img5 from '../Images/photo_5_2026-02-17_15-06-33.jpg';
 import img6 from '../Images/photo_6_2026-02-17_15-06-33.jpg';
-import img7 from '../Images/photo_7_2026-02-17_15-06-33.jpg';
-import img9 from '../Images/photo_9_2026-02-17_15-06-33.jpg';
-
-import imgFeatured1 from '../Images/photo_1_2026-02-17_16-39-00.jpg';
+import img12 from '../Images/photo_12_2026-02-17_15-06-33.jpg';
+import img15 from '../Images/photo_15_2026-02-17_15-06-33.jpg';
+import img16 from '../Images/photo_16_2026-02-17_15-06-33.jpg';
+import img18 from '../Images/photo_18_2026-02-17_15-06-33.jpg';
+import img19 from '../Images/photo_19_2026-02-17_15-06-33.jpg';
 import imgFeatured2 from '../Images/photo_2_2026-02-17_16-39-00.jpg';
 
 const items = [
-    { type: 'video', src: video1, alt: 'Fresh seafood showcase video 1', poster: img1 },
-    { type: 'video', src: video2, alt: 'Fresh seafood showcase video 2', poster: img2 },
-    { type: 'image', src: img1, alt: 'Fresh Red Snapper catch' },
-    { type: 'image', src: img2, alt: 'Daily seafood display' },
-    { type: 'image', src: img3, alt: 'Fresh Grouper sourcing' },
-    { type: 'image', src: img4, alt: 'Premium whole fish' },
-    { type: 'image', src: img5, alt: 'Golden fried delights' },
-    { type: 'image', src: img6, alt: 'Ocean fresh Cassava Fish' },
-    { type: 'image', src: img7, alt: 'Hygienic preparation' },
-    { type: 'image', src: img9, alt: 'Customer favorites' },
-    { type: 'image', src: img10, alt: 'Fresh coastal Prawns' },
-    { type: 'image', src: img11, alt: 'Saturday fried seafood platter' },
-    { type: 'image', src: img12, alt: 'Assorted seafood selection' },
-    { type: 'image', src: img13, alt: 'Quality whole fish' },
-    { type: 'image', src: img14, alt: 'Market fresh Octopus' },
-    { type: 'image', src: img15, alt: 'Ocean catch' },
-    { type: 'image', src: img16, alt: 'Hygienically packed seafood' },
-    { type: 'image', src: img17, alt: 'Premium quality catch' },
-    { type: 'image', src: img18, alt: 'Seafood variety' },
-    { type: 'image', src: img19, alt: 'Cleaned and ready to cook' },
-    { type: 'image', src: img20, alt: 'Deliciously fresh seafood' },
-    { type: 'image', src: img21, alt: 'Weekend seafood favorites' },
-    { type: 'image', src: imgFeatured1, alt: 'Queensons seafood display 1' },
-    { type: 'image', src: imgFeatured2, alt: 'Queensons seafood display 2' },
+    { type: 'video', src: video1, alt: 'Seafood being fried', poster: img6 },
+    { type: 'video', src: video2, alt: 'Seafood preparation at Queensons Foods', poster: img12 },
+    { type: 'image', src: img1, alt: 'Mixed fresh seafood on ice' },
+    { type: 'image', src: img2, alt: 'Fresh whole fish on a tray' },
+    { type: 'image', src: img4, alt: 'Seasoned prawns with chilli' },
+    { type: 'image', src: img15, alt: 'Silver fish on ice' },
+    { type: 'image', src: img16, alt: 'Assorted fresh fish on display' },
+    { type: 'image', src: img18, alt: 'Cooked prawns with lemon' },
+    { type: 'image', src: img19, alt: 'Fresh seafood selection in a market tray' },
+    { type: 'image', src: imgFeatured2, alt: 'Fresh fish fillets on ice' },
 ];
 
 const INITIAL_VISIBLE = 8;
