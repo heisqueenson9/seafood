@@ -121,7 +121,7 @@ const Home = () => {
                         </p>
                     </div>
 
-                    <div className="grid-3">
+                    <div className="product-preview-grid">
                         {popularProducts.map((product) => (
                             <motion.div
                                 key={product.id}
@@ -140,6 +140,10 @@ const Home = () => {
                                         <h3>{product.name}</h3>
                                     </div>
                                     <p>{product.description}</p>
+                                    <div className="product-preview-meta">
+                                        <span>{product.defaultPrep}</span>
+                                        <span>Sold per {product.unit}</span>
+                                    </div>
                                     <Link
                                         to={`/order?item=${encodeURIComponent(product.name)}&prep=${encodeURIComponent(product.defaultPrep)}`}
                                         className="btn-primary product-order-btn"
