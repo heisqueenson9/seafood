@@ -13,6 +13,8 @@
 }
 
 .contact-card-title {
+    font-family: var(--font-heading);
+    font-weight: 600;
     color: var(--secondary);
     font-size: 1.45rem;
     padding-bottom: 0.75rem;

@@ -1,8 +1,9 @@
 /* Google Fonts loaded via index.html */
 
 :root {
-  --font-body: 'Plus Jakarta Sans', sans-serif;
-  --font-heading: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Sora', sans-serif;
+  --font-display: 'DM Serif Display', serif;
   --primary: #d95d48;
   --primary-dark: #b94635;
   --primary-light: #f0a06f;
@@ -183,9 +184,9 @@ img {
 }
 
 .section-title {
-  font-family: var(--font-heading);
+  font-family: var(--font-display);
   font-size: clamp(2.1rem, 4.5vw, 3.4rem);
-  font-weight: 700;
+  font-weight: 400;
   text-align: center;
   margin-bottom: 0.85rem;
   color: var(--secondary);
@@ -389,8 +390,9 @@ body.floating-actions-obscured .floating-whatsapp {
 }
 
 .about-quote-text {
+  font-family: var(--font-display);
   font-size: 1.75rem;
-  font-weight: 800;
+  font-weight: 400;
   font-style: italic;
   margin: 0;
   letter-spacing: -0.02em;
