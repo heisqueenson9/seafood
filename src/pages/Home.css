@@ -9,11 +9,11 @@
     position: absolute;
     width: 22rem;
     height: 22rem;
-    border: 1px solid rgba(20, 125, 154, 0.12);
+    border: 1px solid rgba(217, 93, 72, 0.12);
     border-radius: 50%;
     right: -12rem;
     top: -10rem;
-    box-shadow: 0 0 0 3rem rgba(20, 125, 154, 0.03), 0 0 0 6rem rgba(20, 125, 154, 0.02);
+    box-shadow: 0 0 0 3rem rgba(217, 93, 72, 0.03), 0 0 0 6rem rgba(217, 93, 72, 0.02);
     pointer-events: none;
 }
 
@@ -52,7 +52,7 @@
     align-items: center;
     justify-content: center;
     margin-bottom: 1.5rem;
-    background: rgba(20, 125, 154, 0.1);
+    background: rgba(217, 93, 72, 0.1);
     color: var(--primary);
 }
 
@@ -135,8 +135,8 @@
 
 .home-showcase-section .section-eyebrow {
     color: #d7fff8;
-    background: rgba(143, 211, 223, 0.2);
-    border: 1px solid rgba(143, 211, 223, 0.44);
+    background: rgba(240, 160, 111, 0.2);
+    border: 1px solid rgba(240, 160, 111, 0.44);
 }
 
 .showcase-title {
@@ -447,7 +447,7 @@
 }
 
 .home-cta-banner {
-    background: linear-gradient(120deg, rgba(10, 54, 81, 0.98), rgba(20, 125, 154, 0.9));
+    background: linear-gradient(120deg, rgba(21, 50, 74, 0.98), rgba(217, 93, 72, 0.88));
     border-radius: 2rem;
     padding: 3.5rem;
     display: flex;
